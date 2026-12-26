@@ -1,0 +1,582 @@
+{
+  "tr": [
+    {
+      "id": "00",
+      "title": "İlk ilmek",
+      "subtitle": "Kayar düğüm",
+      "duration": 16,
+      "steps": [
+        [
+          0,
+          "Tek iplikle başla",
+          "Kısa uç solda, yumaktan gelen kısım sağda kalsın."
+        ],
+        [
+          1.8,
+          "İlk halkayı oluştur",
+          "İpi çaprazla. Yumaktan gelen bölümü ilk halkanın arkasına yatır."
+        ],
+        [
+          4,
+          "Arkadan yakala",
+          "Halkanın arkasındaki ipi ortasından tut. İpin ucunu çekme."
+        ],
+        [
+          5.55,
+          "Öne çek",
+          "Bükümü ilk halkanın içinden kendine doğru çek. İkinci halka önde oluşur."
+        ],
+        [
+          9,
+          "Şişe geçir",
+          "Şişi üstteki yeni halkanın ortasından geçir. Sol kol şişin önünde, sağ kol arkasında kalsın."
+        ],
+        [
+          11.6,
+          "Bolluğu al",
+          "Düğümü şişe yaklaştır. İlmek şişin üzerinde kayabilsin."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Düz örgü",
+      "subtitle": "İpliği sar ve yeni ilmeği çek",
+      "duration": 24,
+      "steps": [
+        [
+          0,
+          "Hazırlık",
+          "İplik örgünün arkasında olsun. İlk mor ilmeği uca yaklaştır."
+        ],
+        [
+          2.8,
+          "Sağ şişi geçir",
+          "Yeşil şişi ilk ilmeğin ön bacağının altından arkaya geçir."
+        ],
+        [
+          9.8,
+          "İpliği sar",
+          "Sağdan biraz ip bırak. İpi yeşil şişin arkasından yukarı kaldır."
+        ],
+        [
+          11.55,
+          "Ucu dolaş",
+          "İpi yeşil şişin ucunun dışından dolaştırıp öne getir."
+        ],
+        [
+          13.03,
+          "Sarımı tamamla",
+          "Sağdaki ipi hafifçe çek. Sarım yeşil şişe otursun."
+        ],
+        [
+          14.4,
+          "İlmeği çek",
+          "Şişin ucunu aşağı indir. İpliği mor ilmeğin içinden öne çek."
+        ],
+        [
+          19.6,
+          "Eski ilmeği bırak",
+          "Yalnızca eski ilmeği sol şişten kaydır. Yeni ilmek sağ şişte kalır."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ters örgü",
+      "subtitle": "İplik önde",
+      "duration": 18,
+      "steps": [
+        [
+          0,
+          "İpliği öne al",
+          "İpi iki şişin arasından kendine doğru getir."
+        ],
+        [
+          3,
+          "Sağdan sola gir",
+          "Sağ şişi ilmeğin ön bacağına sağdan sola doğru geçir."
+        ],
+        [
+          7,
+          "İpliği sar",
+          "Öndeki ipi sağ şişin ucuna dola."
+        ],
+        [
+          11,
+          "Arkaya çek",
+          "Sağ şişin ucuyla yeni halkayı ilmeğin içinden arkaya çek."
+        ],
+        [
+          15,
+          "Eski ilmeği bırak",
+          "Eski ilmeği sol şişten kaydır. Ön yüzde küçük bir çıkıntı oluşur."
+        ]
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "00",
+      "title": "First stitch",
+      "subtitle": "Slip knot",
+      "duration": 16,
+      "steps": [
+        [
+          0,
+          "Start with one strand",
+          "Keep the tail on the left and the ball on the right."
+        ],
+        [
+          1.8,
+          "Make a loop",
+          "Cross the yarn. Lay the working strand behind the loop."
+        ],
+        [
+          4,
+          "Reach behind",
+          "Pinch the middle of the strand behind the loop, leaving the tail free."
+        ],
+        [
+          5.55,
+          "Pull forward",
+          "Draw the fold through the loop toward you to form a new loop in front."
+        ],
+        [
+          9,
+          "Insert the needle",
+          "Slide it through the new loop, with the left leg in front and the right leg behind."
+        ],
+        [
+          11.6,
+          "Adjust the knot",
+          "Snug it up to the needle so the loop can still slide."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Knit stitch",
+      "subtitle": "Wrap and draw through",
+      "duration": 24,
+      "steps": [
+        [
+          0,
+          "Get ready",
+          "Keep the yarn behind the work. Slide the first purple stitch to the tip."
+        ],
+        [
+          2.8,
+          "Insert the right needle",
+          "Slide the green needle under the front leg and out the back."
+        ],
+        [
+          9.8,
+          "Lift the yarn",
+          "Allow some slack on the right. Lift the yarn behind the green needle."
+        ],
+        [
+          11.55,
+          "Go around the tip",
+          "Bring the yarn forward around the outside of the green tip."
+        ],
+        [
+          13.03,
+          "Set the wrap",
+          "Gently pull on the right to seat the yarn on the green needle."
+        ],
+        [
+          14.4,
+          "Draw through",
+          "Lower the tip. Pull the yarn forward through the purple stitch."
+        ],
+        [
+          19.6,
+          "Slip off",
+          "Slide only the old stitch off the left needle. The new one stays on the right."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Purl stitch",
+      "subtitle": "Yarn in front",
+      "duration": 18,
+      "steps": [
+        [
+          0,
+          "Bring yarn forward",
+          "Pass the yarn between the needles toward you."
+        ],
+        [
+          3,
+          "From right to left",
+          "Insert the right needle through the front leg from right to left."
+        ],
+        [
+          7,
+          "Wrap",
+          "Take the yarn in front around the right tip."
+        ],
+        [
+          11,
+          "Pull back",
+          "Use the right tip to draw the loop through to the back."
+        ],
+        [
+          15,
+          "Slip off",
+          "Let the old stitch slip off the left needle. A bump appears in front."
+        ]
+      ]
+    }
+  ],
+  "de": [
+    {
+      "id": "00",
+      "title": "Erste Masche",
+      "subtitle": "Schlingenknoten",
+      "duration": 16,
+      "steps": [
+        [
+          0,
+          "Ein Faden",
+          "Das kurze Ende liegt links, das Knäuel rechts."
+        ],
+        [
+          1.8,
+          "Schlinge bilden",
+          "Kreuze den Faden. Lege den Arbeitsfaden hinter die Schlinge."
+        ],
+        [
+          4,
+          "Hinten greifen",
+          "Fasse den Faden hinter der Schlinge in der Mitte. Lass das Ende frei."
+        ],
+        [
+          5.55,
+          "Nach vorn ziehen",
+          "Ziehe die Bucht durch die erste Schlinge zu dir. Vorn entsteht eine neue Schlinge."
+        ],
+        [
+          9,
+          "Nadel einführen",
+          "Stich durch die neue Schlinge. Der linke Schenkel liegt vorn, der rechte hinten."
+        ],
+        [
+          11.6,
+          "Anziehen",
+          "Ziehe den Knoten zur Nadel. Die Masche soll noch gleiten."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Rechte Masche",
+      "subtitle": "Faden umlegen und durchholen",
+      "duration": 24,
+      "steps": [
+        [
+          0,
+          "Vorbereiten",
+          "Der Faden liegt hinter der Arbeit. Schiebe die erste lila Masche zur Spitze."
+        ],
+        [
+          2.8,
+          "Rechts einstechen",
+          "Führe die grüne Nadel unter dem vorderen Maschenschenkel nach hinten."
+        ],
+        [
+          9.8,
+          "Faden anheben",
+          "Gib rechts etwas Faden nach. Hebe ihn hinter der grünen Nadel an."
+        ],
+        [
+          11.55,
+          "Um die Spitze",
+          "Führe den Faden außen um die grüne Nadelspitze nach vorn."
+        ],
+        [
+          13.03,
+          "Faden anlegen",
+          "Ziehe rechts leicht, bis der Faden an der grünen Nadel anliegt."
+        ],
+        [
+          14.4,
+          "Durchholen",
+          "Senke die Spitze und hole den Faden durch die lila Masche nach vorn."
+        ],
+        [
+          19.6,
+          "Abgleiten lassen",
+          "Lass nur die alte Masche links abgleiten. Die neue bleibt rechts."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Linke Masche",
+      "subtitle": "Faden vor der Arbeit",
+      "duration": 18,
+      "steps": [
+        [
+          0,
+          "Faden nach vorn",
+          "Führe den Faden zwischen den Nadeln zu dir."
+        ],
+        [
+          3,
+          "Von rechts nach links",
+          "Stich mit der rechten Nadel von rechts nach links in den vorderen Schenkel."
+        ],
+        [
+          7,
+          "Umlegen",
+          "Lege den vorderen Faden um die rechte Spitze."
+        ],
+        [
+          11,
+          "Nach hinten ziehen",
+          "Hole die Schlinge mit der rechten Spitze nach hinten durch die Masche."
+        ],
+        [
+          15,
+          "Abgleiten lassen",
+          "Lass die alte Masche links abgleiten. Vorn siehst du ein Knötchen."
+        ]
+      ]
+    }
+  ],
+  "es": [
+    {
+      "id": "00",
+      "title": "Primer punto",
+      "subtitle": "Nudo corredizo",
+      "duration": 16,
+      "steps": [
+        [
+          0,
+          "Una hebra",
+          "Deja el cabo a la izquierda y el ovillo a la derecha."
+        ],
+        [
+          1.8,
+          "Forma un aro",
+          "Cruza el hilo. Pasa la hebra del ovillo por detrás del aro."
+        ],
+        [
+          4,
+          "Sujeta por detrás",
+          "Pellizca el centro de la hebra tras el aro sin tirar del cabo."
+        ],
+        [
+          5.55,
+          "Tira hacia ti",
+          "Saca el doblez por el primer aro para formar otro delante."
+        ],
+        [
+          9,
+          "Introduce la aguja",
+          "Pasa por el nuevo aro. La hebra izquierda queda delante y la derecha detrás."
+        ],
+        [
+          11.6,
+          "Ajusta el nudo",
+          "Acércalo a la aguja dejando que el punto se deslice."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Punto derecho",
+      "subtitle": "Envuelve y saca el punto",
+      "duration": 24,
+      "steps": [
+        [
+          0,
+          "Prepara",
+          "Deja la hebra detrás de la labor. Acerca el primer punto morado a la punta."
+        ],
+        [
+          2.8,
+          "Inserta la aguja derecha",
+          "Pasa la aguja verde por debajo de la hebra delantera hacia atrás."
+        ],
+        [
+          9.8,
+          "Levanta la hebra",
+          "Deja holgura a la derecha. Sube el hilo por detrás de la aguja verde."
+        ],
+        [
+          11.55,
+          "Rodea la punta",
+          "Pasa el hilo por fuera de la punta verde hacia delante."
+        ],
+        [
+          13.03,
+          "Ajusta la lazada",
+          "Tira suavemente a la derecha hasta apoyar el hilo en la aguja verde."
+        ],
+        [
+          14.4,
+          "Saca el punto",
+          "Baja la punta y saca la hebra hacia ti por el punto morado."
+        ],
+        [
+          19.6,
+          "Suelta el punto",
+          "Deja caer solo el punto anterior de la aguja izquierda. El nuevo queda a la derecha."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Punto revés",
+      "subtitle": "Hebra delante",
+      "duration": 18,
+      "steps": [
+        [
+          0,
+          "Hebra delante",
+          "Pasa la hebra entre las agujas hacia ti."
+        ],
+        [
+          3,
+          "De derecha a izquierda",
+          "Inserta la aguja derecha por la hebra delantera de derecha a izquierda."
+        ],
+        [
+          7,
+          "Envuelve",
+          "Rodea la punta derecha con la hebra delantera."
+        ],
+        [
+          11,
+          "Tira hacia atrás",
+          "Con la punta derecha saca la nueva lazada por el punto hacia atrás."
+        ],
+        [
+          15,
+          "Suelta el punto",
+          "Suelta el punto de la izquierda. Se forma un relieve delante."
+        ]
+      ]
+    }
+  ],
+  "ja": [
+    {
+      "id": "00",
+      "title": "最初の目",
+      "subtitle": "引き解け結び",
+      "duration": 16,
+      "steps": [
+        [
+          0,
+          "糸を準備",
+          "短い糸端を左、糸玉側を右に置きます。"
+        ],
+        [
+          1.8,
+          "輪を作る",
+          "糸を交差させ、糸玉側の糸を輪の後ろに置きます。"
+        ],
+        [
+          4,
+          "後ろの糸をつまむ",
+          "輪の後ろの糸の中央をつまみます。糸端は引きません。"
+        ],
+        [
+          5.55,
+          "手前に引く",
+          "つまんだ糸を輪から手前に引き出し、新しい輪を作ります。"
+        ],
+        [
+          9,
+          "針を通す",
+          "新しい輪に針を通します。左の糸は針の手前、右の糸は奥です。"
+        ],
+        [
+          11.6,
+          "結び目を整える",
+          "目が針の上で滑る程度に結び目を締めます。"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "title": "表編み",
+      "subtitle": "糸をかけて引き出す",
+      "duration": 24,
+      "steps": [
+        [
+          0,
+          "準備",
+          "糸を編み地の向こう側に置き、紫の目を針先に寄せます。"
+        ],
+        [
+          2.8,
+          "右針を入れる",
+          "緑の針を目の手前の糸の下から奥へ通します。"
+        ],
+        [
+          9.8,
+          "糸を持ち上げる",
+          "右側にゆとりを持たせ、緑の針の後ろで糸を持ち上げます。"
+        ],
+        [
+          11.55,
+          "針先を回る",
+          "緑の針先の外側から糸を手前に回します。"
+        ],
+        [
+          13.03,
+          "糸を整える",
+          "右の糸を軽く引き、緑の針に沿わせます。"
+        ],
+        [
+          14.4,
+          "目を引き出す",
+          "針先を下げ、紫の目から糸を手前に引き出します。"
+        ],
+        [
+          19.6,
+          "古い目を外す",
+          "左針から古い目だけを外します。新しい目は右針に残ります。"
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "title": "裏編み",
+      "subtitle": "糸を手前に置く",
+      "duration": 18,
+      "steps": [
+        [
+          0,
+          "糸を手前に",
+          "両針の間から糸を手前に持ってきます。"
+        ],
+        [
+          3,
+          "右から左へ",
+          "目の手前の糸に右から左へ右針を入れます。"
+        ],
+        [
+          7,
+          "糸をかける",
+          "手前の糸を右針の先にかけます。"
+        ],
+        [
+          11,
+          "奥に引く",
+          "右針の先で新しい輪を目の奥に引き出します。"
+        ],
+        [
+          15,
+          "目を外す",
+          "左針から古い目を外すと手前に小さな横山ができます。"
+        ]
+      ]
+    }
+  ]
+}
