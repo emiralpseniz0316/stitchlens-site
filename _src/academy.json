@@ -1,0 +1,67 @@
+{
+  "tr": {
+    "intro": "19 tekniği adım adım öğren. İlk 9 dersin videosu burada. İleri derslerde yazılı adımları takip edebilir, videonun başlangıcını izleyebilirsin.",
+    "basics": "Diğer temel dersler",
+    "advanced": "İleri teknikler",
+    "preview": "Önizleme",
+    "full": "Tam video",
+    "next": "Diğer örgü dersleri",
+    "written": "Yazılı anlatımla devam et",
+    "videoSteps": "Videodaki adımlar",
+    "premium": "Videonun tamamını uygulamada StitchLens Premium ile izleyebilirsin.",
+    "level": "Temel",
+    "lesson": "Ders"
+  },
+  "en": {
+    "intro": "Learn 19 techniques step by step. Watch all 9 beginner videos here, then explore 10 advanced lessons with written instructions and video previews.",
+    "basics": "More basics",
+    "advanced": "Advanced techniques",
+    "preview": "Preview",
+    "full": "Full video",
+    "next": "Keep learning",
+    "written": "Continue with the written steps",
+    "videoSteps": "Steps in the video",
+    "premium": "Watch the full video in the app with StitchLens Premium.",
+    "level": "Basics",
+    "lesson": "Lesson"
+  },
+  "de": {
+    "intro": "Entdecke 19 Stricktechniken. Die 9 Grundlagenvideos kannst du hier ganz ansehen. Zu den 10 weiterführenden Lektionen gibt es eine Anleitung und eine Videovorschau.",
+    "basics": "Weitere Grundlagen",
+    "advanced": "Für Fortgeschrittene",
+    "preview": "Vorschau",
+    "full": "Ganzes Video",
+    "next": "Weitere Lektionen",
+    "written": "So geht es weiter",
+    "videoSteps": "Schritte im Video",
+    "premium": "Das vollständige Video findest du mit StitchLens Premium in der App.",
+    "level": "Grundlagen",
+    "lesson": "Lektion"
+  },
+  "es": {
+    "intro": "Aprende 19 técnicas paso a paso. Aquí tienes los 9 vídeos básicos completos y 10 lecciones avanzadas con instrucciones escritas y un avance en vídeo.",
+    "basics": "Más técnicas básicas",
+    "advanced": "Técnicas avanzadas",
+    "preview": "Avance",
+    "full": "Vídeo completo",
+    "next": "Sigue aprendiendo",
+    "written": "Continúa con las instrucciones",
+    "videoSteps": "Pasos del vídeo",
+    "premium": "Mira el vídeo completo en la app con StitchLens Premium.",
+    "level": "Nivel básico",
+    "lesson": "Lección"
+  },
+  "ja": {
+    "intro": "19の技法を手順ごとに学べます。基本の9本は動画を最後まで、応用の10本は動画の冒頭とすべての手順を文章でご覧いただけます。",
+    "basics": "基本の続き",
+    "advanced": "応用の編み方",
+    "preview": "試し見",
+    "full": "全編",
+    "next": "ほかのレッスン",
+    "written": "ここからは文章で解説",
+    "videoSteps": "動画の手順",
+    "premium": "動画の全編はアプリのStitchLens Premiumでご覧いただけます。",
+    "level": "基本",
+    "lesson": "レッスン"
+  }
+}

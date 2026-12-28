@@ -1,582 +1,3957 @@
 {
-  "tr": [
-    {
-      "id": "00",
-      "title": "İlk ilmek",
-      "subtitle": "Kayar düğüm",
-      "duration": 16,
-      "steps": [
-        [
-          0,
-          "Tek iplikle başla",
-          "Kısa uç solda, yumaktan gelen kısım sağda kalsın."
-        ],
-        [
-          1.8,
-          "İlk halkayı oluştur",
-          "İpi çaprazla. Yumaktan gelen bölümü ilk halkanın arkasına yatır."
-        ],
-        [
-          4,
-          "Arkadan yakala",
-          "Halkanın arkasındaki ipi ortasından tut. İpin ucunu çekme."
-        ],
-        [
-          5.55,
-          "Öne çek",
-          "Bükümü ilk halkanın içinden kendine doğru çek. İkinci halka önde oluşur."
-        ],
-        [
-          9,
-          "Şişe geçir",
-          "Şişi üstteki yeni halkanın ortasından geçir. Sol kol şişin önünde, sağ kol arkasında kalsın."
-        ],
-        [
-          11.6,
-          "Bolluğu al",
-          "Düğümü şişe yaklaştır. İlmek şişin üzerinde kayabilsin."
-        ]
-      ]
-    },
-    {
-      "id": "02",
-      "title": "Düz örgü",
-      "subtitle": "İpliği sar ve yeni ilmeği çek",
-      "duration": 24,
-      "steps": [
-        [
-          0,
-          "Hazırlık",
-          "İplik örgünün arkasında olsun. İlk mor ilmeği uca yaklaştır."
-        ],
-        [
-          2.8,
-          "Sağ şişi geçir",
-          "Yeşil şişi ilk ilmeğin ön bacağının altından arkaya geçir."
-        ],
-        [
-          9.8,
-          "İpliği sar",
-          "Sağdan biraz ip bırak. İpi yeşil şişin arkasından yukarı kaldır."
-        ],
-        [
-          11.55,
-          "Ucu dolaş",
-          "İpi yeşil şişin ucunun dışından dolaştırıp öne getir."
-        ],
-        [
-          13.03,
-          "Sarımı tamamla",
-          "Sağdaki ipi hafifçe çek. Sarım yeşil şişe otursun."
-        ],
-        [
-          14.4,
-          "İlmeği çek",
-          "Şişin ucunu aşağı indir. İpliği mor ilmeğin içinden öne çek."
-        ],
-        [
-          19.6,
-          "Eski ilmeği bırak",
-          "Yalnızca eski ilmeği sol şişten kaydır. Yeni ilmek sağ şişte kalır."
-        ]
-      ]
-    },
-    {
-      "id": "04",
-      "title": "Ters örgü",
-      "subtitle": "İplik önde",
-      "duration": 18,
-      "steps": [
-        [
-          0,
-          "İpliği öne al",
-          "İpi iki şişin arasından kendine doğru getir."
-        ],
-        [
-          3,
-          "Sağdan sola gir",
-          "Sağ şişi ilmeğin ön bacağına sağdan sola doğru geçir."
-        ],
-        [
-          7,
-          "İpliği sar",
-          "Öndeki ipi sağ şişin ucuna dola."
-        ],
-        [
-          11,
-          "Arkaya çek",
-          "Sağ şişin ucuyla yeni halkayı ilmeğin içinden arkaya çek."
-        ],
-        [
-          15,
-          "Eski ilmeği bırak",
-          "Eski ilmeği sol şişten kaydır. Ön yüzde küçük bir çıkıntı oluşur."
-        ]
-      ]
-    }
-  ],
-  "en": [
-    {
-      "id": "00",
-      "title": "First stitch",
-      "subtitle": "Slip knot",
-      "duration": 16,
-      "steps": [
-        [
-          0,
-          "Start with one strand",
-          "Keep the tail on the left and the ball on the right."
-        ],
-        [
-          1.8,
-          "Make a loop",
-          "Cross the yarn. Lay the working strand behind the loop."
-        ],
-        [
-          4,
-          "Reach behind",
-          "Pinch the middle of the strand behind the loop, leaving the tail free."
-        ],
-        [
-          5.55,
-          "Pull forward",
-          "Draw the fold through the loop toward you to form a new loop in front."
-        ],
-        [
-          9,
-          "Insert the needle",
-          "Slide it through the new loop, with the left leg in front and the right leg behind."
-        ],
-        [
-          11.6,
-          "Adjust the knot",
-          "Snug it up to the needle so the loop can still slide."
-        ]
-      ]
-    },
-    {
-      "id": "02",
-      "title": "Knit stitch",
-      "subtitle": "Wrap and draw through",
-      "duration": 24,
-      "steps": [
-        [
-          0,
-          "Get ready",
-          "Keep the yarn behind the work. Slide the first purple stitch to the tip."
-        ],
-        [
-          2.8,
-          "Insert the right needle",
-          "Slide the green needle under the front leg and out the back."
-        ],
-        [
-          9.8,
-          "Lift the yarn",
-          "Allow some slack on the right. Lift the yarn behind the green needle."
-        ],
-        [
-          11.55,
-          "Go around the tip",
-          "Bring the yarn forward around the outside of the green tip."
-        ],
-        [
-          13.03,
-          "Set the wrap",
-          "Gently pull on the right to seat the yarn on the green needle."
-        ],
-        [
-          14.4,
-          "Draw through",
-          "Lower the tip. Pull the yarn forward through the purple stitch."
-        ],
-        [
-          19.6,
-          "Slip off",
-          "Slide only the old stitch off the left needle. The new one stays on the right."
-        ]
-      ]
-    },
-    {
-      "id": "04",
-      "title": "Purl stitch",
-      "subtitle": "Yarn in front",
-      "duration": 18,
-      "steps": [
-        [
-          0,
-          "Bring yarn forward",
-          "Pass the yarn between the needles toward you."
-        ],
-        [
-          3,
-          "From right to left",
-          "Insert the right needle through the front leg from right to left."
-        ],
-        [
-          7,
-          "Wrap",
-          "Take the yarn in front around the right tip."
-        ],
-        [
-          11,
-          "Pull back",
-          "Use the right tip to draw the loop through to the back."
-        ],
-        [
-          15,
-          "Slip off",
-          "Let the old stitch slip off the left needle. A bump appears in front."
-        ]
-      ]
-    }
-  ],
-  "de": [
-    {
-      "id": "00",
-      "title": "Erste Masche",
-      "subtitle": "Schlingenknoten",
-      "duration": 16,
-      "steps": [
-        [
-          0,
-          "Ein Faden",
-          "Das kurze Ende liegt links, das Knäuel rechts."
-        ],
-        [
-          1.8,
-          "Schlinge bilden",
-          "Kreuze den Faden. Lege den Arbeitsfaden hinter die Schlinge."
-        ],
-        [
-          4,
-          "Hinten greifen",
-          "Fasse den Faden hinter der Schlinge in der Mitte. Lass das Ende frei."
-        ],
-        [
-          5.55,
-          "Nach vorn ziehen",
-          "Ziehe die Bucht durch die erste Schlinge zu dir. Vorn entsteht eine neue Schlinge."
-        ],
-        [
-          9,
-          "Nadel einführen",
-          "Stich durch die neue Schlinge. Der linke Schenkel liegt vorn, der rechte hinten."
-        ],
-        [
-          11.6,
-          "Anziehen",
-          "Ziehe den Knoten zur Nadel. Die Masche soll noch gleiten."
-        ]
-      ]
-    },
-    {
-      "id": "02",
-      "title": "Rechte Masche",
-      "subtitle": "Faden umlegen und durchholen",
-      "duration": 24,
-      "steps": [
-        [
-          0,
-          "Vorbereiten",
-          "Der Faden liegt hinter der Arbeit. Schiebe die erste lila Masche zur Spitze."
-        ],
-        [
-          2.8,
-          "Rechts einstechen",
-          "Führe die grüne Nadel unter dem vorderen Maschenschenkel nach hinten."
-        ],
-        [
-          9.8,
-          "Faden anheben",
-          "Gib rechts etwas Faden nach. Hebe ihn hinter der grünen Nadel an."
-        ],
-        [
-          11.55,
-          "Um die Spitze",
-          "Führe den Faden außen um die grüne Nadelspitze nach vorn."
-        ],
-        [
-          13.03,
-          "Faden anlegen",
-          "Ziehe rechts leicht, bis der Faden an der grünen Nadel anliegt."
-        ],
-        [
-          14.4,
-          "Durchholen",
-          "Senke die Spitze und hole den Faden durch die lila Masche nach vorn."
-        ],
-        [
-          19.6,
-          "Abgleiten lassen",
-          "Lass nur die alte Masche links abgleiten. Die neue bleibt rechts."
-        ]
-      ]
-    },
-    {
-      "id": "04",
-      "title": "Linke Masche",
-      "subtitle": "Faden vor der Arbeit",
-      "duration": 18,
-      "steps": [
-        [
-          0,
-          "Faden nach vorn",
-          "Führe den Faden zwischen den Nadeln zu dir."
-        ],
-        [
-          3,
-          "Von rechts nach links",
-          "Stich mit der rechten Nadel von rechts nach links in den vorderen Schenkel."
-        ],
-        [
-          7,
-          "Umlegen",
-          "Lege den vorderen Faden um die rechte Spitze."
-        ],
-        [
-          11,
-          "Nach hinten ziehen",
-          "Hole die Schlinge mit der rechten Spitze nach hinten durch die Masche."
-        ],
-        [
-          15,
-          "Abgleiten lassen",
-          "Lass die alte Masche links abgleiten. Vorn siehst du ein Knötchen."
-        ]
-      ]
-    }
-  ],
-  "es": [
-    {
-      "id": "00",
-      "title": "Primer punto",
-      "subtitle": "Nudo corredizo",
-      "duration": 16,
-      "steps": [
-        [
-          0,
-          "Una hebra",
-          "Deja el cabo a la izquierda y el ovillo a la derecha."
-        ],
-        [
-          1.8,
-          "Forma un aro",
-          "Cruza el hilo. Pasa la hebra del ovillo por detrás del aro."
-        ],
-        [
-          4,
-          "Sujeta por detrás",
-          "Pellizca el centro de la hebra tras el aro sin tirar del cabo."
-        ],
-        [
-          5.55,
-          "Tira hacia ti",
-          "Saca el doblez por el primer aro para formar otro delante."
-        ],
-        [
-          9,
-          "Introduce la aguja",
-          "Pasa por el nuevo aro. La hebra izquierda queda delante y la derecha detrás."
-        ],
-        [
-          11.6,
-          "Ajusta el nudo",
-          "Acércalo a la aguja dejando que el punto se deslice."
-        ]
-      ]
-    },
-    {
-      "id": "02",
-      "title": "Punto derecho",
-      "subtitle": "Envuelve y saca el punto",
-      "duration": 24,
-      "steps": [
-        [
-          0,
-          "Prepara",
-          "Deja la hebra detrás de la labor. Acerca el primer punto morado a la punta."
-        ],
-        [
-          2.8,
-          "Inserta la aguja derecha",
-          "Pasa la aguja verde por debajo de la hebra delantera hacia atrás."
-        ],
-        [
-          9.8,
-          "Levanta la hebra",
-          "Deja holgura a la derecha. Sube el hilo por detrás de la aguja verde."
-        ],
-        [
-          11.55,
-          "Rodea la punta",
-          "Pasa el hilo por fuera de la punta verde hacia delante."
-        ],
-        [
-          13.03,
-          "Ajusta la lazada",
-          "Tira suavemente a la derecha hasta apoyar el hilo en la aguja verde."
-        ],
-        [
-          14.4,
-          "Saca el punto",
-          "Baja la punta y saca la hebra hacia ti por el punto morado."
-        ],
-        [
-          19.6,
-          "Suelta el punto",
-          "Deja caer solo el punto anterior de la aguja izquierda. El nuevo queda a la derecha."
-        ]
-      ]
-    },
-    {
-      "id": "04",
-      "title": "Punto revés",
-      "subtitle": "Hebra delante",
-      "duration": 18,
-      "steps": [
-        [
-          0,
-          "Hebra delante",
-          "Pasa la hebra entre las agujas hacia ti."
-        ],
-        [
-          3,
-          "De derecha a izquierda",
-          "Inserta la aguja derecha por la hebra delantera de derecha a izquierda."
-        ],
-        [
-          7,
-          "Envuelve",
-          "Rodea la punta derecha con la hebra delantera."
-        ],
-        [
-          11,
-          "Tira hacia atrás",
-          "Con la punta derecha saca la nueva lazada por el punto hacia atrás."
-        ],
-        [
-          15,
-          "Suelta el punto",
-          "Suelta el punto de la izquierda. Se forma un relieve delante."
-        ]
-      ]
-    }
-  ],
-  "ja": [
-    {
-      "id": "00",
-      "title": "最初の目",
-      "subtitle": "引き解け結び",
-      "duration": 16,
-      "steps": [
-        [
-          0,
-          "糸を準備",
-          "短い糸端を左、糸玉側を右に置きます。"
-        ],
-        [
-          1.8,
-          "輪を作る",
-          "糸を交差させ、糸玉側の糸を輪の後ろに置きます。"
-        ],
-        [
-          4,
-          "後ろの糸をつまむ",
-          "輪の後ろの糸の中央をつまみます。糸端は引きません。"
-        ],
-        [
-          5.55,
-          "手前に引く",
-          "つまんだ糸を輪から手前に引き出し、新しい輪を作ります。"
-        ],
-        [
-          9,
-          "針を通す",
-          "新しい輪に針を通します。左の糸は針の手前、右の糸は奥です。"
-        ],
-        [
-          11.6,
-          "結び目を整える",
-          "目が針の上で滑る程度に結び目を締めます。"
-        ]
-      ]
-    },
-    {
-      "id": "02",
-      "title": "表編み",
-      "subtitle": "糸をかけて引き出す",
-      "duration": 24,
-      "steps": [
-        [
-          0,
-          "準備",
-          "糸を編み地の向こう側に置き、紫の目を針先に寄せます。"
-        ],
-        [
-          2.8,
-          "右針を入れる",
-          "緑の針を目の手前の糸の下から奥へ通します。"
-        ],
-        [
-          9.8,
-          "糸を持ち上げる",
-          "右側にゆとりを持たせ、緑の針の後ろで糸を持ち上げます。"
-        ],
-        [
-          11.55,
-          "針先を回る",
-          "緑の針先の外側から糸を手前に回します。"
-        ],
-        [
-          13.03,
-          "糸を整える",
-          "右の糸を軽く引き、緑の針に沿わせます。"
-        ],
-        [
-          14.4,
-          "目を引き出す",
-          "針先を下げ、紫の目から糸を手前に引き出します。"
-        ],
-        [
-          19.6,
-          "古い目を外す",
-          "左針から古い目だけを外します。新しい目は右針に残ります。"
-        ]
-      ]
-    },
-    {
-      "id": "04",
-      "title": "裏編み",
-      "subtitle": "糸を手前に置く",
-      "duration": 18,
-      "steps": [
-        [
-          0,
-          "糸を手前に",
-          "両針の間から糸を手前に持ってきます。"
-        ],
-        [
-          3,
-          "右から左へ",
-          "目の手前の糸に右から左へ右針を入れます。"
-        ],
-        [
-          7,
-          "糸をかける",
-          "手前の糸を右針の先にかけます。"
-        ],
-        [
-          11,
-          "奥に引く",
-          "右針の先で新しい輪を目の奥に引き出します。"
-        ],
-        [
-          15,
-          "目を外す",
-          "左針から古い目を外すと手前に小さな横山ができます。"
-        ]
-      ]
-    }
-  ]
+ "tr": [
+  {
+   "id": "00",
+   "title": "İlk ilmek",
+   "subtitle": "Kayar düğüm",
+   "duration": 16,
+   "steps": [
+    [
+     0,
+     "Tek iplikle başla",
+     "Kısa uç solda, yumaktan gelen kısım sağda kalsın."
+    ],
+    [
+     1.8,
+     "İlk halkayı oluştur",
+     "İpi çaprazla. Yumaktan gelen bölümü ilk halkanın arkasına yatır."
+    ],
+    [
+     4,
+     "Arkadan yakala",
+     "Halkanın arkasındaki ipi ortasından tut. İpin ucunu çekme."
+    ],
+    [
+     5.55,
+     "Öne çek",
+     "Bükümü ilk halkanın içinden kendine doğru çek. İkinci halka önde oluşur."
+    ],
+    [
+     9,
+     "Şişe geçir",
+     "Şişi üstteki yeni halkanın ortasından geçir. Sol kol şişin önünde, sağ kol arkasında kalsın."
+    ],
+    [
+     11.6,
+     "Bolluğu al",
+     "Düğümü şişe yaklaştır. İlmek şişin üzerinde kayabilsin."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "ilk-ilmek",
+   "headline": "İlk ilmek nasıl atılır?",
+   "description": "Kayar düğüm için ipi nasıl çaprazlayacağını, ikinci halkayı nasıl çekeceğini ve şişe nasıl geçireceğini gör."
+  },
+  {
+   "id": "01",
+   "title": "İlmek atma",
+   "subtitle": "Örerek ilmek atma",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "İlk ilmeğe gir",
+     "Kısa uç solda kalsın. Sağ şişi ilk ilmeğe önden arkaya geçir."
+    ],
+    [
+     5,
+     "İpliği sar",
+     "İpe pay ver ve sağ şişin ucunun dışından dolaştır."
+    ],
+    [
+     8,
+     "Halkayı çek",
+     "Yeni halkayı öne çek. İlk ilmeği sol şişten bırakma."
+    ],
+    [
+     12,
+     "Sol şişe aktar",
+     "Sol şişin ucunu yeni halkaya geçir. İlk ilmek de sol şişte kalsın."
+    ],
+    [
+     16,
+     "İki ilmek",
+     "Sağ şişi çek. Sol şişte aynı ipten iki ilmek kaldı."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "ilmek-atma",
+   "headline": "Örerek ilmek nasıl atılır?",
+   "description": "İlk halkadan yeni bir ilmek çekip sol şişe aktar. Aynı hareketi tekrarlayarak örgünün başlangıç kenarını oluştur."
+  },
+  {
+   "id": "02",
+   "title": "Düz örgü",
+   "subtitle": "İpliği sar ve yeni ilmeği çek",
+   "duration": 24,
+   "steps": [
+    [
+     0,
+     "Hazırlık",
+     "İplik örgünün arkasında olsun. İlk mor ilmeği uca yaklaştır."
+    ],
+    [
+     2.8,
+     "Sağ şişi geçir",
+     "Yeşil şişi ilk ilmeğin ön bacağının altından arkaya geçir."
+    ],
+    [
+     9.8,
+     "İpliği sar",
+     "Sağdan biraz ip bırak. İpi yeşil şişin arkasından yukarı kaldır."
+    ],
+    [
+     11.55,
+     "Ucu dolaş",
+     "İpi yeşil şişin ucunun dışından dolaştırıp öne getir."
+    ],
+    [
+     13.03,
+     "Sarımı tamamla",
+     "Sağdaki ipi hafifçe çek. Sarım yeşil şişe otursun."
+    ],
+    [
+     14.4,
+     "İlmeği çek",
+     "Şişin ucunu aşağı indir. İpliği mor ilmeğin içinden öne çek."
+    ],
+    [
+     19.6,
+     "Eski ilmeği bırak",
+     "Yalnızca eski ilmeği sol şişten kaydır. Yeni ilmek sağ şişte kalır."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "duz-orgu",
+   "headline": "Düz örgü nasıl örülür?",
+   "description": "İpliği arkada tut, sağ şişi ilmeğe geçir, ipi sar ve yeni ilmeği çek. Düz örgüyü adım adım izle."
+  },
+  {
+   "id": "03",
+   "title": "Üç ilmek peş peşe",
+   "subtitle": "Bir ilmekten diğerine",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Birinci ilmek",
+     "Beş ilmek sol şişte. İlk ilmeğe gir ve ipi sağ şişe sar."
+    ],
+    [
+     6,
+     "Öne çek",
+     "Yeni ilmeği öne çek. Eski ilmek sol şişten ayrılsın."
+    ],
+    [
+     10,
+     "Sıradakine geç",
+     "Ördüğün ilmeği sağ şişin gövdesine kaydır. Sıradaki mor ilmeği uca getir."
+    ],
+    [
+     12,
+     "İkinci ilmek",
+     "Sağ şişteki ilmeği koruyarak bir sonraki mor ilmeğe gir."
+    ],
+    [
+     16,
+     "İkinciyi tamamla",
+     "İpliği sar, öne çek ve eski ilmeği bırak."
+    ],
+    [
+     20,
+     "Bir ilmek daha",
+     "İki yeni ilmeği birlikte sağa kaydır. Sol şişte üç ilmek kaldı."
+    ],
+    [
+     22,
+     "Üçüncü ilmek",
+     "Aynı hareketi bu kez durmadan izle."
+    ],
+    [
+     29,
+     "İlmekleri say",
+     "Sol şişte iki, sağ şişte üç ilmek var. Toplam hâlâ beş."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "uc-ilmek-pes-pese",
+   "headline": "Art arda üç düz ilmek nasıl örülür?",
+   "description": "Ördüğün ilmeği sağ şişte tutarken sıradakini sol şişin ucuna kaydır. Üç ilmek ördükten sonra iki şişteki toplamı kontrol et."
+  },
+  {
+   "id": "04",
+   "title": "Ters örgü",
+   "subtitle": "İplik önde",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "İpliği öne al",
+     "İpi iki şişin arasından kendine doğru getir."
+    ],
+    [
+     3,
+     "Sağdan sola gir",
+     "Sağ şişi ilmeğin ön bacağına sağdan sola doğru geçir."
+    ],
+    [
+     7,
+     "İpliği sar",
+     "Öndeki ipi sağ şişin ucuna dola."
+    ],
+    [
+     11,
+     "Arkaya çek",
+     "Sağ şişin ucuyla yeni halkayı ilmeğin içinden arkaya çek."
+    ],
+    [
+     15,
+     "Eski ilmeği bırak",
+     "Eski ilmeği sol şişten kaydır. Ön yüzde küçük bir çıkıntı oluşur."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "ters-orgu",
+   "headline": "Ters örgü nasıl örülür?",
+   "description": "İpliği iki şişin arasından öne al. Sağ şişin hangi yönden girdiğini ve yeni ilmeğin arkaya nasıl geçtiğini izle."
+  },
+  {
+   "id": "05",
+   "title": "Renk grubu değişimi",
+   "subtitle": "Aynı sırada iki renk",
+   "duration": 28,
+   "steps": [
+    [
+     0,
+     "Grubu tamamla",
+     "İlk grubun son ilmeğini mercan iplikle düz ör."
+    ],
+    [
+     11.25,
+     "Yeni rengi al",
+     "Mercan ilmeği sağ şişte tut. Mercan ipi bırak, arkada bekleyen mavi ipi al."
+    ],
+    [
+     15,
+     "Yeni gruba gir",
+     "Sıradaki mor ilmeğe gir. Mavi ipi sağ şişe sar."
+    ],
+    [
+     21.25,
+     "İlk mavi ilmek",
+     "Mavi halkayı öne çek. Arkadaki ipi germe."
+    ],
+    [
+     26.25,
+     "Aynı sırada kal",
+     "İki renk de sağ şişte. Yeni grubu maviyle sürdür."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "renk-degistirme",
+   "headline": "Aynı sırada renk nasıl değiştirilir?",
+   "description": "Mercan renkli son ilmeği ördükten sonra mavi ipe geç. Yeni renk grubuna başlarken örgünün arkasındaki ipi gevşek tut."
+  },
+  {
+   "id": "06",
+   "title": "Sıra sonu ve dönüş",
+   "subtitle": "Yeni sıraya başlama",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Son ilmeği ör",
+     "Sol şişteki son ilmeği düz ör. Sağ şişte üç ilmek olacak."
+    ],
+    [
+     11.25,
+     "Şişleri değiştir",
+     "Sıkılan mor ilmeği örgüde bırak. İşi çevir, üç ilmeği taşıyan yeşil şişi sol eline al."
+    ],
+    [
+     16.25,
+     "İpi arkaya al",
+     "Kenar ilmeğini de düz öreceğiz. İpi şişlerin arasından arkaya al."
+    ],
+    [
+     18.75,
+     "Yeni sıraya başla",
+     "İlk ilmeğin ön bacağına gir. İpi yeni sağ şişe sar."
+    ],
+    [
+     25,
+     "İlk ilmeği çek",
+     "Yeni halkayı öne çek ve eski ilmeği bırak."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "sira-sonu-ve-donus",
+   "headline": "Sıra sonunda örgü nasıl çevrilir?",
+   "description": "Sıranın son ilmeğini ör, şişleri el değiştir ve ipi arkaya al. Yeni sıranın ilk ilmeğini örerken kenarda fazladan halka oluşmasını önle."
+  },
+  {
+   "id": "07",
+   "title": "Haroşa",
+   "subtitle": "İki yönde de düz ör",
+   "duration": 63,
+   "steps": [
+    [
+     0,
+     "İlk düz ilmek",
+     "İpi arkada tut. Sağ şişi mor ilmeğe sok, ipi sar ve içinden çek."
+    ],
+    [
+     9,
+     "Sırayı sürdür",
+     "Yeni ilmeği sağ şişte bırak. Sıradaki mor ilmeği aynı şekilde düz ör."
+    ],
+    [
+     18,
+     "Kenara gel",
+     "Son ilmeği de düz ör. Şimdi üç mercan ilmek sağ şişte."
+    ],
+    [
+     27,
+     "İşi çevir",
+     "İlmekleri taşıyan şişi sol eline al. Aynı ipin dönüş sırasında izlediği yolu sarıyla gösteriyoruz."
+    ],
+    [
+     33,
+     "Dönüşte düz ör",
+     "İpi yine arkaya al. İlk mercan ilmeğin içinden yeni bir ilmek çek."
+    ],
+    [
+     42,
+     "İkinci ilmek",
+     "Arka yüzde de düz örmeye devam et. Altta yatay bir diş oluşuyor."
+    ],
+    [
+     51,
+     "Sırayı tamamla",
+     "Son ilmeği düz ör ve çevir. İki sıra birlikte bir haroşa dişi oluşturur."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "harosa",
+   "headline": "Haroşa nasıl örülür?",
+   "description": "Düz parçada hem gidişte hem dönüşte düz ilmek ör. İki sıranın birlikte nasıl tek bir haroşa dişi oluşturduğunu izle."
+  },
+  {
+   "id": "08",
+   "title": "Örgüyü bitirme",
+   "subtitle": "İlk ilmeği ikincinin üzerinden geçir",
+   "duration": 39,
+   "steps": [
+    [
+     0,
+     "İlk ilmeği yakala",
+     "İki ilmeği düz ördün. Sol şişi önden getir, sağdaki ilk ilmeğin içine sok."
+    ],
+    [
+     3.6,
+     "İlmeği genişlet",
+     "Mercan ilmeği kaldır. Bir kolu önde, diğeri arkada kalsın."
+    ],
+    [
+     6.2,
+     "Üzerinden aşır",
+     "Mercan ilmeği yeşil ilmeğin iki yanından geçir. Sağ şişin ucunu aşınca bırak."
+    ],
+    [
+     11.5,
+     "Bir ilmek daha",
+     "Sıradaki ilmeği örüp sağ şişe al. Burada sarı ilmeğin aktarımını gösteriyoruz."
+    ],
+    [
+     16,
+     "Yeniden yakala",
+     "Bu kez sağdaki yeşil ilmeğe sol şişle önden gir."
+    ],
+    [
+     19.6,
+     "İki yana aç",
+     "Yeşil ilmeği, sarı ilmeği içine alacak kadar genişlet."
+    ],
+    [
+     22.2,
+     "Uçtan bırak",
+     "Sarı ilmeği yerinde tut. Yeşil ilmeği onun ve sağ şişin ucunun üzerinden aşır."
+    ],
+    [
+     28.4,
+     "Son ilmek",
+     "Son ilmeği uzat, şişten çıkar. İpi bir karış pay bırakarak kes."
+    ],
+    [
+     31.65,
+     "Ucu geçir",
+     "Sarı halkayı açık tut. Kesilen ucu arkadan öne geçir ve ipi çekerek son ilmeği sıkıştır."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "ilmek-kapatma",
+   "headline": "İlmekler nasıl kapatılır?",
+   "description": "İlk ilmeği ikinci ilmeğin üzerinden aşırarak kenarı kapat. Son halkadan ipi geçirerek örgüyü sabitle."
+  },
+  {
+   "id": "09",
+   "title": "İlmek artırma",
+   "subtitle": "Ön ve arka bacaktan artırma · KFB",
+   "duration": 10,
+   "steps": [
+    [
+     0,
+     "Ön bacaktan ör",
+     "İlmeği düz ör. Eski ilmeği henüz sol şişten çıkarma."
+    ],
+    [
+     7,
+     "İlmeği koru",
+     "İlk yeni ilmeği sağ şişin gerisine kaydır."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Arka bacaktan ör",
+     "Sağ şişi aynı ilmeğin arka bacağına geçir. İpliği tekrar sar ve içinden ikinci bir ilmek çek."
+    ],
+    [
+     "Eski ilmeği bırak",
+     "Eski ilmeği sol şişten kaydır. Bir ilmekten iki ilmek oluştu."
+    ]
+   ],
+   "slug": "ilmek-artirma-kfb",
+   "headline": "Bir ilmekten iki ilmek nasıl çıkarılır? (KFB)",
+   "description": "Aynı ilmeğin önce ön, sonra arka bacağını düz ör. İkinci halkayı da çekene kadar eski ilmeği sol şişte tut."
+  },
+  {
+   "id": "10",
+   "title": "İlmek eksiltme",
+   "subtitle": "İki ilmeği birlikte düz örme · K2tog",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "İki ilmeği seç",
+     "Sol şişin ucundaki iki ilmeği yan yana yaklaştır."
+    ],
+    [
+     3,
+     "İkisinden geç",
+     "Önce ikinci ilmeğin (mavi), sonra ilk ilmeğin (mor) ön bacağına gir. İkisini birlikte tut."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Bir kez sar",
+     "İpi tek bir kez sar ve iki ilmeğin içinden birlikte çek."
+    ],
+    [
+     "İkisini bırak",
+     "İki eski ilmeği kaydır. Sağ şişte bir yeni ilmek kalır."
+    ]
+   ],
+   "slug": "ilmek-eksiltme-k2tog",
+   "headline": "İki ilmek birlikte nasıl örülür? (K2tog)",
+   "description": "Sağa eğimli bir eksiltme için iki ilmeği tek seferde düz ör. Şişin hangi ilmeğe önce girdiğini ve ipin nereden çıktığını gör."
+  },
+  {
+   "id": "11",
+   "title": "Saç örgüsü",
+   "subtitle": "İki ilmeği önde bekleterek çaprazla",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "İki ilmeği al",
+     "Yardımcı şişin ucunu ilk iki mercan ilmeğin açıklığından geçir. Henüz örme."
+    ],
+    [
+     4.3,
+     "Önde beklet",
+     "Sol şişi iki ilmekten geri çek. Yardımcı şişi ilmeklerle birlikte ön tarafa al."
+    ]
+   ],
+   "textSteps": [
+    [
+     "İlk mavi ilmek",
+     "Sarı ip çalışma ipi. Sağ şişle ilk mavi ilmeğin içinden yeni bir ilmek çek."
+    ],
+    [
+     "İkinci mavi ilmek",
+     "Diğer mavi ilmeği de düz ör. İki yeni ilmek sağ şişte kalsın."
+    ],
+    [
+     "Yardımcı şişe geç",
+     "Boşalan sol şişi uzaklaştır. Mercan ilmekleri taşıyan yardımcı şişi sol eline al."
+    ],
+    [
+     "İlk mercan ilmek",
+     "Yardımcı şişteki ilk ilmeği düz ör. Mercan kol mavi kolun önünde uzanır."
+    ],
+    [
+     "Çaprazı tamamla",
+     "İkinci mercan ilmeği de ör. Dört yeni ilmek sağ şişte, iki kolun sırası değişti."
+    ]
+   ],
+   "slug": "sac-orgusu",
+   "headline": "Yardımcı şişle saç örgüsü nasıl yapılır?",
+   "description": "İki ilmeği örgünün önünde beklet. Diğer ikisini ördükten sonra bekleyen ilmekleri örerek dört ilmeklik bir burgu oluştur."
+  },
+  {
+   "id": "12",
+   "title": "Ajur",
+   "subtitle": "Bir dola, iki ilmeği birlikte ör",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "İpi öne al",
+     "Sarı ipi iki şişin arasından öne al. Sağ şişi ilmeğe henüz sokma."
+    ],
+    [
+     2.7,
+     "Bir dola",
+     "İpi sağ şişin üzerinden arkaya yatır. Oluşan dolama şişte kalsın."
+    ]
+   ],
+   "textSteps": [
+    [
+     "İkisini birlikte al",
+     "Sağ şişi önce mavi, sonra mor ilmeğin ön bacağından geçir. Dolamayı sağ şişte tut."
+    ],
+    [
+     "İpi sar",
+     "Dolamayı sağ şişte geride tut. Aynı sarı ipi şişin ucuna sar."
+    ],
+    [
+     "Birlikte çek",
+     "Yeni ilmeği iki eski ilmeğin içinden birden çıkar. Dolamayı düşürme."
+    ],
+    [
+     "Şişten bırak",
+     "İki eski ilmeği sol şişten kaydır. Dolama eksilen ilmeği dengeler, ajur deliği oluşur."
+    ]
+   ],
+   "slug": "ajur",
+   "headline": "Dolama ve eksiltmeyle ajur nasıl örülür?",
+   "description": "Bir dolamayla küçük bir delik aç. Yanındaki iki ilmeği birlikte örerek sıradaki ilmek sayısını koru."
+  },
+  {
+   "id": "13",
+   "title": "Fair Isle",
+   "subtitle": "İki rengi sıranın arkasında taşı",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Mercanla başla",
+     "Mercan iple bir düz ilmek ör. Mavi ip arkada serbestçe beklesin."
+    ],
+    [
+     6.75,
+     "Mavi ipi al",
+     "Mercanı arkada bırak. Maviyi alırken şişteki ilmeklerin aralığını koru."
+    ],
+    [
+     9,
+     "Maviyle ör",
+     "Sağ şişi sıradaki ilmeğe sok. Mavi ipi sar ve ilmeğin içinden çek."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Bir mavi daha",
+     "Bir ilmek daha mavi ör. Mercan ipi kesmeden arkada taşı."
+    ],
+    [
+     "Mercana dön",
+     "İki mavi ilmeği sağ şişte yay. Mercanı arkadan alırken ipi germe."
+    ],
+    [
+     "Son ilmeği ör",
+     "Mercan iple bir düz ilmek daha ör. İki mavi ilmeğin arkasında bir iplik köprüsü oluşur."
+    ],
+    [
+     "Arkayı incele",
+     "Örneğin arkasına bak. Mercan ip iki mavi ilmeğin arkasında kumaşı büzmeden uzanmalı."
+    ]
+   ],
+   "slug": "fair-isle",
+   "headline": "Fair Isle örgüde ipler nasıl taşınır?",
+   "description": "İki rengi aynı sıra boyunca kullan. Arkadaki ipi fazla çekmeden ilmekleri sağ şişte yayarak desenin büzülmesini önle."
+  },
+  {
+   "id": "14",
+   "title": "Intarsia",
+   "subtitle": "Ayrı yumakları renk sınırında kilitle",
+   "duration": 15.75,
+   "steps": [
+    [
+     0,
+     "İki yumak",
+     "Her renk alanı için ayrı yumak kullan. İlk mercan ilmeği düz ör."
+    ],
+    [
+     9,
+     "Sınıra gel",
+     "İkinci mercan ilmeği de ör. Mavi ip kendi alanının kenarında beklesin."
+    ]
+   ],
+   "textSteps": [
+    [
+     "İpleri çaprazla",
+     "Mercan ipi arkaya bırak. Maviyi mercanın altından alarak birleşim yerini kilitle."
+    ],
+    [
+     "Maviyle başla",
+     "İlk mavi ilmeği ör. Arada delik kalmaması için iki ipi hafifçe toparla."
+    ],
+    [
+     "Maviyle devam",
+     "Sıradaki ilmeği de mavi ör. Mercan ipi bu alanın arkasına taşıma."
+    ],
+    [
+     "Birleşime bak",
+     "Örgünün arkasında iki ip yalnızca renk sınırında buluşur. Dönüşte de burada çaprazla."
+    ]
+   ],
+   "slug": "intarsia",
+   "headline": "İntarsia örgüde renkler nasıl birleştirilir?",
+   "description": "Her renk alanı için ayrı yumak kullan. Renk sınırında ipleri birbirinin altından geçirerek iki alanı boşluk bırakmadan birleştir."
+  },
+  {
+   "id": "15",
+   "title": "Dairesel örgü",
+   "subtitle": "İlk turu birleştir",
+   "duration": 6,
+   "steps": [
+    [
+     0,
+     "Kenarları kontrol et",
+     "İlmeklerin alt kenarı kablo boyunca aynı yöne baksın. Burgu varsa başlamadan düzelt."
+    ],
+    [
+     1,
+     "Tur başını işaretle",
+     "Halkayı sağ şişin ucundan geçir. Çalışma ipi sağdaki son ilmekten gelsin."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Turu birleştir",
+     "İşi çevirmeden soldaki ilk ilmeğe gir. Sağdaki son ilmekten gelen mercan iple düz ör."
+    ],
+    [
+     "Boşluğu kapat",
+     "Yeni ilmeği sağ şişte tut. Bağlantıdaki fazla ipi nazikçe topla, aşırı sıkma."
+    ],
+    [
+     "İkinci ilmek",
+     "Aynı yönde ikinci ilmeği de düz ör. İşaretleyici ilk ilmeğin gerisinde kalsın."
+    ],
+    [
+     "Aynı yönde sürdür",
+     "Örgüyü çevirmeden devam et. İşaretleyiciye yeniden geldiğinde onu sağ şişe aktar."
+    ]
+   ],
+   "slug": "dairesel-orgu",
+   "headline": "Dairesel örgüde ilk tur nasıl birleştirilir?",
+   "description": "Misinalı şişte ilmeklerin dönmediğini kontrol et. Tur başını işaretle ve son ilmeğin ipiyle ilk ilmeği ör."
+  },
+  {
+   "id": "16",
+   "title": "Düşen ilmeği kurtar",
+   "subtitle": "Düz örgüde iki basamağı tığla onar",
+   "duration": 5.4,
+   "steps": [
+    [
+     0,
+     "Kaçağı bul",
+     "Mercan ilmek düşmüş. Üstünde iki yatay ip var. En alttaki sarı iple başla."
+    ],
+    [
+     1.9,
+     "Önden gir",
+     "Tığı mercan ilmeğin ortasından önden arkaya geçir. İlmeği açık tut."
+    ],
+    [
+     3.7,
+     "Sarı ipliği yakala",
+     "Tığı en yakın yatay ipin arkasına uzat. Yalnızca sarı ipi kavra."
+    ]
+   ],
+   "textSteps": [
+    [
+     "İçinden çek",
+     "Sarı ipin ortasını mercan halkanın hizasına indir. Halkadan öne doğru çek."
+    ],
+    [
+     "Yeni ilmeği kaldır",
+     "Tığı yukarı kaldır. Mercan ilmek altta kalırken sarı ip yeni bir halka oluşturur."
+    ],
+    [
+     "Sıradaki basamak",
+     "Tığı sarı halkanın içinden arkaya geçir. Üstteki mavi ipi yakala."
+    ],
+    [
+     "Tekrar çek",
+     "Mavi ipin ortasını sarı ilmeğin içinden öne çek. İki yandaki örgüyü sabit tut."
+    ],
+    [
+     "Şişe yaklaştır",
+     "Mavi ilmeği tığ üzerinde kaldır. İlmeğin iki kolunu burmadan aç."
+    ],
+    [
+     "Şişe aktar",
+     "Sol şişi mavi ilmeğin açıklığından geçir. Altı sarı ilmeğe bağlı kalsın. Tığı öne çekip çıkar."
+    ]
+   ],
+   "slug": "dusen-ilmegi-kurtarma",
+   "headline": "Düşen ilmek tığla nasıl kurtarılır?",
+   "description": "Düz örgüde kaçan ilmeği tığla yakala. İki yatay ipi alttan üste sırayla içinden geçirip ilmeği şişe geri al."
+  },
+  {
+   "id": "17",
+   "title": "Hatalı ilmeği düzelt",
+   "subtitle": "Bir düz ilmeği geri alma",
+   "duration": 8,
+   "steps": [
+    [
+     0,
+     "Son ilmeği bul",
+     "Sağ şişteki son mercan ilmeğin hemen altındaki mor ilmeği bul."
+    ],
+    [
+     4,
+     "Alt ilmeği yakala",
+     "Sol şişin ucunu eski ilmeğin içine geçir. İlmeği şişte güvene al."
+    ]
+   ],
+   "textSteps": [
+    [
+     "İpi geri çek",
+     "Sağ şişi çıkarırken mercan ipi yavaşça geri çek."
+    ],
+    [
+     "Yeniden hazırla",
+     "Mor ilmek sol şişte. Bacakların yönünü kontrol et ve tekrar ör."
+    ]
+   ],
+   "slug": "ilmegi-geri-alma",
+   "headline": "Yanlış örülen ilmek nasıl geri alınır?",
+   "description": "Son ördüğün ilmeğin altındaki halkayı sol şişle yakala. İpi yavaşça çekerek tek ilmeği geri al ve yeniden ör."
+  },
+  {
+   "id": "18",
+   "title": "Şema okuma",
+   "subtitle": "Düz parçada dört sıra ve motif tekrarı",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Sağ alttan başla",
+     "Bu şemada her kare bir ilmek, her renk bir iplik. Ön yüzde en alt sırayı sağdan sola oku."
+    ],
+    [
+     6,
+     "Bir üst sıraya çık",
+     "Sol uçta son ilmeği örüp işi çevir. Şemada aynı kenardan bir kare yukarı çık. Ok sağa dönecek."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Arka yüz",
+     "Arka yüzde soldan sağa oku. Her kareyi kendi renginde bir ilmek olarak ör."
+    ],
+    [
+     "Sağda dön",
+     "Sağ kenarda işi çevir. Bir kare yukarı çık. Bu kez sağdan sola ilerleyeceksin."
+    ],
+    [
+     "Ön yüz",
+     "Yine sağdan sola oku. Bu sıradaki sekiz kare de mercan renkli."
+    ],
+    [
+     "Solda dön",
+     "Son ilmeği ör, işi çevir. Bir üst sıranın en sol karesinden devam et."
+    ],
+    [
+     "Dördüncü sıra",
+     "Arka yüzde soldan sağa ilerle. İki yarıdaki renk sırasını karşılaştır."
+    ],
+    [
+     "Tekrarı bul",
+     "Çerçeve dört ilmeklik motifi gösteriyor. Sekiz ilmekte bu motifi iki kez uygula."
+    ]
+   ],
+   "slug": "orgu-semasi-okuma",
+   "headline": "Örgü şeması nasıl okunur?",
+   "description": "Düz parça için hazırlanmış renkli bir şemayı dört sıra boyunca takip et. Dönüşlerde okuma yönünü değiştir ve dört ilmeklik tekrarı bul."
+  }
+ ],
+ "en": [
+  {
+   "id": "00",
+   "title": "First stitch",
+   "subtitle": "Slip knot",
+   "duration": 16,
+   "steps": [
+    [
+     0,
+     "Start with one strand",
+     "Keep the tail on the left and the ball on the right."
+    ],
+    [
+     1.8,
+     "Make a loop",
+     "Cross the yarn. Lay the working strand behind the loop."
+    ],
+    [
+     4,
+     "Reach behind",
+     "Pinch the middle of the strand behind the loop, leaving the tail free."
+    ],
+    [
+     5.55,
+     "Pull forward",
+     "Draw the fold through the loop toward you to form a new loop in front."
+    ],
+    [
+     9,
+     "Insert the needle",
+     "Slide it through the new loop, with the left leg in front and the right leg behind."
+    ],
+    [
+     11.6,
+     "Adjust the knot",
+     "Snug it up to the needle so the loop can still slide."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "knitting-slip-knot",
+   "headline": "How to tie a slip knot",
+   "description": "Cross the yarn, pull a second loop through and slip it onto your needle. Learn how to adjust the knot without pulling it too tight."
+  },
+  {
+   "id": "01",
+   "title": "Casting on",
+   "subtitle": "Knitted cast-on",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Insert",
+     "Leave the tail on the left. Insert the right needle from front to back."
+    ],
+    [
+     5,
+     "Wrap",
+     "Give the yarn some slack and take it around the outside of the right tip."
+    ],
+    [
+     8,
+     "Pull through",
+     "Draw the new loop forward. Keep the first stitch on the left needle."
+    ],
+    [
+     12,
+     "Transfer left",
+     "Insert the left tip into the new loop beside the first stitch."
+    ],
+    [
+     16,
+     "Two stitches",
+     "Withdraw the right needle. Two stitches of the same yarn remain on the left."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "knitted-cast-on",
+   "headline": "How to do a knitted cast-on",
+   "description": "Draw a loop through the first stitch and place it on the left needle. Repeat to build your cast-on edge without dropping the original stitch."
+  },
+  {
+   "id": "02",
+   "title": "Knit stitch",
+   "subtitle": "Wrap and draw through",
+   "duration": 24,
+   "steps": [
+    [
+     0,
+     "Get ready",
+     "Keep the yarn behind the work. Slide the first purple stitch to the tip."
+    ],
+    [
+     2.8,
+     "Insert the right needle",
+     "Slide the green needle under the front leg and out the back."
+    ],
+    [
+     9.8,
+     "Lift the yarn",
+     "Allow some slack on the right. Lift the yarn behind the green needle."
+    ],
+    [
+     11.55,
+     "Go around the tip",
+     "Bring the yarn forward around the outside of the green tip."
+    ],
+    [
+     13.03,
+     "Set the wrap",
+     "Gently pull on the right to seat the yarn on the green needle."
+    ],
+    [
+     14.4,
+     "Draw through",
+     "Lower the tip. Pull the yarn forward through the purple stitch."
+    ],
+    [
+     19.6,
+     "Slip off",
+     "Slide only the old stitch off the left needle. The new one stays on the right."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "knit-stitch",
+   "headline": "How to knit a stitch",
+   "description": "Keep the yarn in back, insert the right needle, wrap the yarn and draw a new loop through. Follow the knit stitch one step at a time."
+  },
+  {
+   "id": "03",
+   "title": "Three stitches in a row",
+   "subtitle": "Move from stitch to stitch",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "First stitch",
+     "Start with five on the left. Insert the right needle and wrap it."
+    ],
+    [
+     6,
+     "Pull forward",
+     "Draw the new stitch through and slip the old one off the left tip."
+    ],
+    [
+     10,
+     "Move along",
+     "Slide the new stitch down the right needle. Bring the next purple stitch to the tip."
+    ],
+    [
+     12,
+     "Second stitch",
+     "Keep the new stitch on the right as you enter the next purple one."
+    ],
+    [
+     16,
+     "Finish the second",
+     "Wrap, pull forward and let the old stitch slip off."
+    ],
+    [
+     20,
+     "Make space",
+     "Slide both new stitches to the right. Three remain on the left."
+    ],
+    [
+     22,
+     "Third stitch",
+     "Watch the same movement without pauses."
+    ],
+    [
+     29,
+     "Count",
+     "Two on the left, three on the right. Still five in total."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "knit-three-stitches",
+   "headline": "How to knit three stitches in a row",
+   "description": "Slide each new stitch along the right needle and bring the next one to the tip. Count the stitches on both needles after three repeats."
+  },
+  {
+   "id": "04",
+   "title": "Purl stitch",
+   "subtitle": "Yarn in front",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Bring yarn forward",
+     "Pass the yarn between the needles toward you."
+    ],
+    [
+     3,
+     "From right to left",
+     "Insert the right needle through the front leg from right to left."
+    ],
+    [
+     7,
+     "Wrap",
+     "Take the yarn in front around the right tip."
+    ],
+    [
+     11,
+     "Pull back",
+     "Use the right tip to draw the loop through to the back."
+    ],
+    [
+     15,
+     "Slip off",
+     "Let the old stitch slip off the left needle. A bump appears in front."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "purl-stitch",
+   "headline": "How to purl a stitch",
+   "description": "Bring the yarn between the needles to the front. Watch how the right needle goes in and how the new loop comes out at the back."
+  },
+  {
+   "id": "05",
+   "title": "Changing colors",
+   "subtitle": "Two colors in one row",
+   "duration": 28,
+   "steps": [
+    [
+     0,
+     "Finish the group",
+     "Knit its last stitch in coral."
+    ],
+    [
+     11.25,
+     "Pick up blue",
+     "Keep the coral stitch on the right. Drop the coral yarn and pick up blue at the back."
+    ],
+    [
+     15,
+     "New group",
+     "Enter the next purple stitch. Wrap the right needle with blue."
+    ],
+    [
+     21.25,
+     "First blue stitch",
+     "Draw the blue loop forward. Keep the yarn loose behind."
+    ],
+    [
+     26.25,
+     "Same row",
+     "Both colors are on the right. Continue in blue."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "change-yarn-color",
+   "headline": "How to change yarn colors mid-row",
+   "description": "Finish the last coral stitch and pick up the blue yarn. See how to start a new color group while keeping the strand at the back loose."
+  },
+  {
+   "id": "06",
+   "title": "End of row and turn",
+   "subtitle": "Start a new row",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Last stitch",
+     "Knit the last stitch on the left. There are now three on the right."
+    ],
+    [
+     11.25,
+     "Switch hands",
+     "Keep the snug purple stitch in the fabric. Turn and take the green needle with three stitches in your left hand."
+    ],
+    [
+     16.25,
+     "Yarn behind",
+     "Pass the yarn back between the needles to knit the edge stitch."
+    ],
+    [
+     18.75,
+     "New row",
+     "Enter the front leg and wrap the new right needle."
+    ],
+    [
+     25,
+     "First stitch",
+     "Draw the new loop forward and slip off the old stitch."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "turn-your-knitting",
+   "headline": "How to turn your knitting at the end of a row",
+   "description": "Work the last stitch and swap hands. Bring the yarn to the back between the needles before starting the next row to avoid an extra loop."
+  },
+  {
+   "id": "07",
+   "title": "Garter stitch",
+   "subtitle": "Knit every row",
+   "duration": 63,
+   "steps": [
+    [
+     0,
+     "First stitch",
+     "Yarn behind. Insert the right needle into the purple stitch, wrap and pull through."
+    ],
+    [
+     9,
+     "Continue",
+     "Keep the new stitch on the right. Knit the next purple stitch the same way."
+    ],
+    [
+     18,
+     "At the edge",
+     "Knit the last stitch. Three coral stitches are on the right."
+    ],
+    [
+     27,
+     "Turn",
+     "Take the full needle in your left hand. Yellow shows the same yarn on the return row."
+    ],
+    [
+     33,
+     "Knit back",
+     "Yarn behind again. Pull a new loop through the first coral stitch."
+    ],
+    [
+     42,
+     "Second stitch",
+     "Keep knitting on the wrong side. A ridge appears below."
+    ],
+    [
+     51,
+     "Finish the row",
+     "Knit the last stitch and turn. Two rows make one ridge."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "garter-stitch",
+   "headline": "How to knit garter stitch flat",
+   "description": "Knit every stitch on both sides of a flat piece. Follow the turn and see why two rows of knitting make one garter ridge."
+  },
+  {
+   "id": "08",
+   "title": "Binding off",
+   "subtitle": "Pass the first stitch over the second",
+   "duration": 39,
+   "steps": [
+    [
+     0,
+     "Catch the first",
+     "Knit two. Insert the left needle from the front into the first stitch on the right."
+    ],
+    [
+     3.6,
+     "Open the loop",
+     "Lift the coral stitch, one leg in front and one behind."
+    ],
+    [
+     6.2,
+     "Pass it over",
+     "Bring the coral loop around the green stitch and off the right tip."
+    ],
+    [
+     11.5,
+     "Knit one more",
+     "Knit the next stitch onto the right needle, shown in yellow."
+    ],
+    [
+     16,
+     "Catch again",
+     "Insert the left tip into the green stitch from the front."
+    ],
+    [
+     19.6,
+     "Open both sides",
+     "Stretch the green loop to fit around the yellow stitch."
+    ],
+    [
+     22.2,
+     "Lift off",
+     "Keep yellow in place. Pass green over it and off the right tip."
+    ],
+    [
+     28.4,
+     "Last stitch",
+     "Lengthen the loop and remove the needle. Cut a handspan of yarn for the tail."
+    ],
+    [
+     31.65,
+     "Secure the tail",
+     "Pass the tail through the yellow loop from back to front. Pull snug."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "bind-off",
+   "headline": "How to bind off knitting",
+   "description": "Lift the first stitch over the second to form a finished edge. Repeat across the row and secure the last loop with the yarn tail."
+  },
+  {
+   "id": "09",
+   "title": "Increasing",
+   "subtitle": "Knit front and back · KFB",
+   "duration": 10,
+   "steps": [
+    [
+     0,
+     "Knit the front",
+     "Knit one but keep the old stitch on the left needle."
+    ],
+    [
+     7,
+     "Keep the new stitch",
+     "Slide it down the right needle."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Knit the back",
+     "Enter the back leg of the same stitch. Wrap and draw another loop through."
+    ],
+    [
+     "Release",
+     "Slip the old stitch off the left needle. One has become two."
+    ]
+   ],
+   "slug": "knit-front-and-back",
+   "headline": "How to knit front and back (KFB)",
+   "description": "Increase one stitch by knitting into both legs of a single loop. Learn when to let the old stitch slip off the left needle."
+  },
+  {
+   "id": "10",
+   "title": "Decreasing",
+   "subtitle": "Knit two together · K2tog",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "Choose two",
+     "Bring two stitches together at the left tip."
+    ],
+    [
+     3,
+     "Insert through both",
+     "Enter the front legs of the second stitch (blue), then the first (purple)."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Wrap once",
+     "Draw a single loop through both stitches."
+    ],
+    [
+     "Release both",
+     "Slip both old stitches off. One new stitch stays on the right."
+    ]
+   ],
+   "slug": "knit-two-together",
+   "headline": "How to knit two together (K2tog)",
+   "description": "Make a right-leaning decrease. See which stitch to enter first and how to draw one new loop through both stitches."
+  },
+  {
+   "id": "11",
+   "title": "Cable stitch",
+   "subtitle": "Cross two stitches in front",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Take two",
+     "Slip a cable needle through the first two coral stitches without knitting."
+    ],
+    [
+     4.3,
+     "Hold in front",
+     "Withdraw the left needle from both. Hold them on the cable needle in front."
+    ]
+   ],
+   "textSteps": [
+    [
+     "First blue stitch",
+     "Use the right needle to pull the yellow working yarn through the first blue stitch."
+    ],
+    [
+     "Second blue stitch",
+     "Knit the other blue stitch. Keep both new stitches on the right."
+    ],
+    [
+     "Switch needles",
+     "Put the empty needle aside. Take the cable needle with the coral stitches in your left hand."
+    ],
+    [
+     "First coral stitch",
+     "Knit from the cable needle. Coral crosses in front of blue."
+    ],
+    [
+     "Finish the cross",
+     "Knit the second coral stitch. Four stitches sit on the right in their new order."
+    ]
+   ],
+   "slug": "cable-knitting",
+   "headline": "How to knit a four-stitch cable",
+   "description": "Hold two stitches in front on a cable needle, knit the next two, then work the held stitches to form a left-crossing cable."
+  },
+  {
+   "id": "12",
+   "title": "Lace",
+   "subtitle": "Yarn over, knit two together",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "Yarn forward",
+     "Bring yellow forward between the needles before inserting the right tip."
+    ],
+    [
+     2.7,
+     "Yarn over",
+     "Lay the yarn over the right needle toward the back. Keep the loop on the needle."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Catch two",
+     "Enter blue then purple through the front legs. Keep the yarn over on the right."
+    ],
+    [
+     "Wrap",
+     "Slide the yarn over back along the right needle. Wrap the same yellow yarn around the tip."
+    ],
+    [
+     "Draw through",
+     "Pull through both old stitches without dropping the yarn over."
+    ],
+    [
+     "Let go",
+     "Slip off both stitches. The yarn over restores the count and makes an eyelet."
+    ]
+   ],
+   "slug": "lace-eyelet",
+   "headline": "How to knit a lace eyelet",
+   "description": "Pair a yarn over with a knit-two-together decrease. The yarn over makes a small opening while the decrease keeps your stitch count even."
+  },
+  {
+   "id": "13",
+   "title": "Fair Isle",
+   "subtitle": "Carry two colors across the back",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Start in coral",
+     "Knit one in coral. Let blue hang loosely at the back."
+    ],
+    [
+     6.75,
+     "Pick up blue",
+     "Leave coral behind. Keep the stitches spaced as you pick up blue."
+    ],
+    [
+     9,
+     "Knit in blue",
+     "Insert the right needle, wrap blue and draw it through."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Another blue stitch",
+     "Knit one more in blue, carrying coral uncut behind."
+    ],
+    [
+     "Return to coral",
+     "Spread the two blue stitches on the right. Pick up coral loosely from behind."
+    ],
+    [
+     "Last stitch",
+     "Knit one in coral. A float spans the two blue stitches."
+    ],
+    [
+     "Check the back",
+     "The coral float should span both blue stitches without puckering the fabric."
+    ]
+   ],
+   "slug": "fair-isle",
+   "headline": "How to carry yarn in Fair Isle knitting",
+   "description": "Work with two colors across a row. Spread out the stitches on the right needle so the float behind them leaves room for the fabric to stretch."
+  },
+  {
+   "id": "14",
+   "title": "Intarsia",
+   "subtitle": "Interlock separate yarns at the color change",
+   "duration": 15.75,
+   "steps": [
+    [
+     0,
+     "Two balls",
+     "Use a separate ball per color block. Knit the first coral stitch."
+    ],
+    [
+     9,
+     "Reach the join",
+     "Knit another in coral. Blue waits at the edge of its block."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Cross the yarns",
+     "Drop coral behind. Bring blue up from under coral to lock the join."
+    ],
+    [
+     "Begin blue",
+     "Knit the first blue stitch. Gently snug up both yarns to close the gap."
+    ],
+    [
+     "Continue",
+     "Knit another blue stitch. Leave coral at the join."
+    ],
+    [
+     "Check the join",
+     "At the back, the strands meet only at the join. Cross them there on the return row too."
+    ]
+   ],
+   "slug": "intarsia",
+   "headline": "How to join colors in intarsia knitting",
+   "description": "Use a separate ball for each block of color. Pick up the new yarn from under the old one to close the gap at the join."
+  },
+  {
+   "id": "15",
+   "title": "Knitting in the round",
+   "subtitle": "Join the first round",
+   "duration": 6,
+   "steps": [
+    [
+     0,
+     "Check the edge",
+     "Face the cast-on edge the same way along the cable. Untwist it before joining."
+    ],
+    [
+     1,
+     "Mark the start",
+     "Slip a marker onto the right tip. The working yarn comes from the last stitch on the right."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Join",
+     "Without turning, knit the first stitch on the left with coral from the last stitch on the right."
+    ],
+    [
+     "Close the gap",
+     "Hold the new stitch on the right. Take up slack at the join without pulling tight."
+    ],
+    [
+     "Second stitch",
+     "Knit in the same direction. The marker stays behind the first stitch."
+    ],
+    [
+     "Keep going",
+     "Continue without turning. Slip the marker to the right needle when you reach it again."
+    ]
+   ],
+   "slug": "join-in-the-round",
+   "headline": "How to join knitting in the round",
+   "description": "Check the cast-on edge for twists, mark the start of the round and knit the first stitch using the yarn from the last stitch."
+  },
+  {
+   "id": "16",
+   "title": "Rescue a dropped stitch",
+   "subtitle": "Repair two rungs with a crochet hook",
+   "duration": 5.4,
+   "steps": [
+    [
+     0,
+     "Find the drop",
+     "Two strands lie above the dropped coral stitch. Start with the lower yellow one."
+    ],
+    [
+     1.9,
+     "Insert from the front",
+     "Pass the hook through the coral loop to the back. Hold the loop open."
+    ],
+    [
+     3.7,
+     "Catch yellow",
+     "Reach behind the nearest rung and catch only the yellow strand."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Pull through",
+     "Lower the middle of the yellow strand to the coral loop. Draw it through to the front."
+    ],
+    [
+     "Lift",
+     "Raise the hook. Yellow forms a new loop above the coral stitch."
+    ],
+    [
+     "Next rung",
+     "Reach through the yellow loop and catch the blue strand above."
+    ],
+    [
+     "Pull again",
+     "Draw blue forward through yellow. Hold the fabric steady on both sides."
+    ],
+    [
+     "Lift to the needle",
+     "Raise the blue loop on the hook. Spread its legs without twisting."
+    ],
+    [
+     "Return the stitch",
+     "Insert the left needle through blue, still linked to yellow. Slide the hook out toward you."
+    ]
+   ],
+   "slug": "fix-dropped-stitch",
+   "headline": "How to pick up a dropped knit stitch",
+   "description": "Catch the loose loop with a crochet hook. Work up two ladder bars in order, then return the repaired stitch to the needle."
+  },
+  {
+   "id": "17",
+   "title": "Undo a stitch",
+   "subtitle": "Unknit one knit stitch",
+   "duration": 8,
+   "steps": [
+    [
+     0,
+     "Find the last stitch",
+     "Locate the purple stitch below the last coral stitch on the right."
+    ],
+    [
+     4,
+     "Catch the stitch below",
+     "Insert the left tip into the old stitch. Hold it securely."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Pull back",
+     "Withdraw the right needle while gently pulling back the coral yarn."
+    ],
+    [
+     "Knit again",
+     "Check the orientation of the purple stitch on the left before knitting it again."
+    ]
+   ],
+   "slug": "undo-a-knit-stitch",
+   "headline": "How to undo a knit stitch",
+   "description": "Insert the left needle into the stitch below the last one you worked. Ease the yarn out to undo just one stitch and knit it again."
+  },
+  {
+   "id": "18",
+   "title": "Reading a chart",
+   "subtitle": "Four flat rows and a pattern repeat",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Start at bottom right",
+     "Each square is a stitch and each color a yarn. Read the bottom row from right to left on the right side."
+    ],
+    [
+     6,
+     "Move up one row",
+     "Knit the last stitch on the left. Turn and move up one square at that edge. The arrow points right."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Wrong side",
+     "Read left to right. Work one stitch in the color of each square."
+    ],
+    [
+     "Turn on the right",
+     "Turn at the right edge and move up one square. Now go right to left."
+    ],
+    [
+     "Right side",
+     "Read right to left again. All eight squares are coral."
+    ],
+    [
+     "Turn on the left",
+     "Work the last stitch and turn. Continue at the far left of the next row."
+    ],
+    [
+     "Fourth row",
+     "On the wrong side, go left to right. Compare the colors in each half."
+    ],
+    [
+     "Find the repeat",
+     "The frame marks four stitches. Repeat this motif twice over eight stitches."
+    ]
+   ],
+   "slug": "read-knitting-charts",
+   "headline": "How to read a knitting chart worked flat",
+   "description": "Follow four rows of a colorwork chart. Change reading direction when you turn and find the four-stitch repeat in an eight-stitch row."
+  }
+ ],
+ "de": [
+  {
+   "id": "00",
+   "title": "Erste Masche",
+   "subtitle": "Schlingenknoten",
+   "duration": 16,
+   "steps": [
+    [
+     0,
+     "Ein Faden",
+     "Das kurze Ende liegt links, das Knäuel rechts."
+    ],
+    [
+     1.8,
+     "Schlinge bilden",
+     "Kreuze den Faden. Lege den Arbeitsfaden hinter die Schlinge."
+    ],
+    [
+     4,
+     "Hinten greifen",
+     "Fasse den Faden hinter der Schlinge in der Mitte. Lass das Ende frei."
+    ],
+    [
+     5.55,
+     "Nach vorn ziehen",
+     "Ziehe die Bucht durch die erste Schlinge zu dir. Vorn entsteht eine neue Schlinge."
+    ],
+    [
+     9,
+     "Nadel einführen",
+     "Stich durch die neue Schlinge. Der linke Schenkel liegt vorn, der rechte hinten."
+    ],
+    [
+     11.6,
+     "Anziehen",
+     "Ziehe den Knoten zur Nadel. Die Masche soll noch gleiten."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "anfangsschlinge",
+   "headline": "Anfangsschlinge für den Maschenanschlag",
+   "description": "Kreuze das Garn, ziehe eine zweite Schlaufe hindurch und lege sie auf die Nadel. Ziehe den Knoten nur leicht an."
+  },
+  {
+   "id": "01",
+   "title": "Maschenanschlag",
+   "subtitle": "Aufstricken",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Einstechen",
+     "Lass das Ende links. Stich mit der rechten Nadel von vorn nach hinten ein."
+    ],
+    [
+     5,
+     "Umwickeln",
+     "Lass etwas Faden locker und führe ihn außen um die rechte Spitze."
+    ],
+    [
+     8,
+     "Durchholen",
+     "Ziehe die neue Schlinge nach vorn. Die erste Masche bleibt links."
+    ],
+    [
+     12,
+     "Nach links nehmen",
+     "Stich mit der linken Spitze neben der ersten Masche in die neue Schlinge."
+    ],
+    [
+     16,
+     "Zwei Maschen",
+     "Ziehe die rechte Nadel heraus. Links liegen zwei Maschen aus demselben Faden."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "maschen-aufstricken",
+   "headline": "Maschen anschlagen durch Aufstricken",
+   "description": "Ziehe eine neue Schlinge durch die erste Masche und setze sie auf die linke Nadel. Wiederhole den Vorgang für die Anschlagkante."
+  },
+  {
+   "id": "02",
+   "title": "Rechte Masche",
+   "subtitle": "Faden umlegen und durchholen",
+   "duration": 24,
+   "steps": [
+    [
+     0,
+     "Vorbereiten",
+     "Der Faden liegt hinter der Arbeit. Schiebe die erste lila Masche zur Spitze."
+    ],
+    [
+     2.8,
+     "Rechts einstechen",
+     "Führe die grüne Nadel unter dem vorderen Maschenschenkel nach hinten."
+    ],
+    [
+     9.8,
+     "Faden anheben",
+     "Gib rechts etwas Faden nach. Hebe ihn hinter der grünen Nadel an."
+    ],
+    [
+     11.55,
+     "Um die Spitze",
+     "Führe den Faden außen um die grüne Nadelspitze nach vorn."
+    ],
+    [
+     13.03,
+     "Faden anlegen",
+     "Ziehe rechts leicht, bis der Faden an der grünen Nadel anliegt."
+    ],
+    [
+     14.4,
+     "Durchholen",
+     "Senke die Spitze und hole den Faden durch die lila Masche nach vorn."
+    ],
+    [
+     19.6,
+     "Abgleiten lassen",
+     "Lass nur die alte Masche links abgleiten. Die neue bleibt rechts."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "rechte-maschen",
+   "headline": "Rechte Maschen stricken",
+   "description": "Der Faden liegt hinten. Stich mit der rechten Nadel ein, lege den Faden um die Spitze und ziehe die neue Masche durch."
+  },
+  {
+   "id": "03",
+   "title": "Drei Maschen nacheinander",
+   "subtitle": "Von Masche zu Masche",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Erste Masche",
+     "Links liegen fünf Maschen. Stich rechts ein und lege den Faden um die Nadel."
+    ],
+    [
+     6,
+     "Nach vorn ziehen",
+     "Hole die neue Masche durch und lass die alte links abgleiten."
+    ],
+    [
+     10,
+     "Weiterrücken",
+     "Schiebe die neue Masche auf den rechten Schaft und die nächste lila Masche zur Spitze."
+    ],
+    [
+     12,
+     "Zweite Masche",
+     "Halte die Masche rechts und stich in die nächste lila Masche ein."
+    ],
+    [
+     16,
+     "Zweite abschließen",
+     "Faden umlegen, nach vorn durchholen und die alte Masche abgleiten lassen."
+    ],
+    [
+     20,
+     "Platz schaffen",
+     "Schiebe beide neuen Maschen nach rechts. Links bleiben drei."
+    ],
+    [
+     22,
+     "Dritte Masche",
+     "Sieh dir die Bewegung jetzt ohne Pause an."
+    ],
+    [
+     29,
+     "Nachzählen",
+     "Zwei links, drei rechts. Zusammen immer noch fünf."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "drei-rechte-maschen",
+   "headline": "Drei rechte Maschen hintereinander stricken",
+   "description": "Schiebe die fertige Masche auf der rechten Nadel weiter. Hole die nächste zur Spitze und zähle am Ende die Maschen auf beiden Nadeln."
+  },
+  {
+   "id": "04",
+   "title": "Linke Masche",
+   "subtitle": "Faden vor der Arbeit",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Faden nach vorn",
+     "Führe den Faden zwischen den Nadeln zu dir."
+    ],
+    [
+     3,
+     "Von rechts nach links",
+     "Stich mit der rechten Nadel von rechts nach links in den vorderen Schenkel."
+    ],
+    [
+     7,
+     "Umlegen",
+     "Lege den vorderen Faden um die rechte Spitze."
+    ],
+    [
+     11,
+     "Nach hinten ziehen",
+     "Hole die Schlinge mit der rechten Spitze nach hinten durch die Masche."
+    ],
+    [
+     15,
+     "Abgleiten lassen",
+     "Lass die alte Masche links abgleiten. Vorn siehst du ein Knötchen."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "linke-maschen",
+   "headline": "Linke Maschen stricken",
+   "description": "Hole den Faden zwischen den Nadeln nach vorn. Beobachte, wie die rechte Nadel einsticht und die neue Masche nach hinten zieht."
+  },
+  {
+   "id": "05",
+   "title": "Farbwechsel",
+   "subtitle": "Zwei Farben in einer Reihe",
+   "duration": 28,
+   "steps": [
+    [
+     0,
+     "Gruppe beenden",
+     "Stricke die letzte Masche in Koralle rechts."
+    ],
+    [
+     11.25,
+     "Blau aufnehmen",
+     "Die korallfarbene Masche bleibt rechts. Lass den Faden los und nimm hinten Blau auf."
+    ],
+    [
+     15,
+     "Neue Gruppe",
+     "Stich in die nächste lila Masche und lege Blau um die rechte Nadel."
+    ],
+    [
+     21.25,
+     "Erste blaue Masche",
+     "Hole Blau nach vorn. Lass den Faden hinten locker."
+    ],
+    [
+     26.25,
+     "Gleiche Reihe",
+     "Beide Farben liegen rechts. Stricke in Blau weiter."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "farbwechsel",
+   "headline": "Die Farbe mitten in der Reihe wechseln",
+   "description": "Stricke die letzte Masche in Koralle und nimm den blauen Faden auf. Lass den Faden auf der Rückseite locker mitlaufen."
+  },
+  {
+   "id": "06",
+   "title": "Reihenende und Wenden",
+   "subtitle": "Eine neue Reihe beginnen",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Letzte Masche",
+     "Stricke die letzte Masche rechts. Jetzt liegen drei rechts."
+    ],
+    [
+     11.25,
+     "Nadeln wechseln",
+     "Die lila Masche bleibt im Gestrick. Wende und nimm die grüne Nadel mit drei Maschen nach links."
+    ],
+    [
+     16.25,
+     "Faden nach hinten",
+     "Führe den Faden zwischen den Nadeln nach hinten für eine rechte Randmasche."
+    ],
+    [
+     18.75,
+     "Neue Reihe",
+     "Stich in den vorderen Schenkel und umwickle die neue rechte Nadel."
+    ],
+    [
+     25,
+     "Erste Masche",
+     "Hole die Schlinge nach vorn und lass die alte Masche abgleiten."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "strickarbeit-wenden",
+   "headline": "Am Reihenende die Strickarbeit wenden",
+   "description": "Stricke die letzte Masche, wechsle die Nadeln und führe den Faden zwischen den Spitzen nach hinten. So vermeidest du eine zusätzliche Schlinge."
+  },
+  {
+   "id": "07",
+   "title": "Kraus rechts",
+   "subtitle": "In beiden Richtungen rechts stricken",
+   "duration": 63,
+   "steps": [
+    [
+     0,
+     "Erste Masche",
+     "Faden hinten. Stich rechts in die lila Masche, lege den Faden um und hole ihn durch."
+    ],
+    [
+     9,
+     "Weiterstricken",
+     "Lass die neue Masche rechts. Stricke die nächste lila Masche genauso."
+    ],
+    [
+     18,
+     "Am Rand",
+     "Stricke die letzte Masche rechts. Rechts liegen drei Maschen in Koralle."
+    ],
+    [
+     27,
+     "Wenden",
+     "Nimm die volle Nadel nach links. Gelb zeigt denselben Faden in der Rückreihe."
+    ],
+    [
+     33,
+     "Zurückstricken",
+     "Faden wieder hinten. Hole eine neue Masche durch die erste korallfarbene Masche."
+    ],
+    [
+     42,
+     "Zweite Masche",
+     "Stricke auf der Rückseite rechts weiter. Unten entsteht eine Rippe."
+    ],
+    [
+     51,
+     "Reihe beenden",
+     "Stricke die letzte Masche rechts und wende. Zwei Reihen bilden eine Rippe."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "kraus-rechts",
+   "headline": "Kraus rechts in Reihen stricken",
+   "description": "Stricke in Hin- und Rückreihen nur rechte Maschen. Schau dir an, wie zwei gestrickte Reihen zusammen eine Krausrippe ergeben."
+  },
+  {
+   "id": "08",
+   "title": "Abketten",
+   "subtitle": "Erste Masche über die zweite heben",
+   "duration": 39,
+   "steps": [
+    [
+     0,
+     "Erste erfassen",
+     "Stricke zwei rechts. Stich mit der linken Nadel von vorn in die zuerst gestrickte Masche."
+    ],
+    [
+     3.6,
+     "Weiten",
+     "Hebe die korallfarbene Masche an. Ein Schenkel liegt vorn, einer hinten."
+    ],
+    [
+     6.2,
+     "Überziehen",
+     "Hebe die korallfarbene Schlinge um die grüne Masche herum über die rechte Spitze."
+    ],
+    [
+     11.5,
+     "Noch eine Masche",
+     "Stricke die nächste Masche auf die rechte Nadel. Hier ist sie gelb."
+    ],
+    [
+     16,
+     "Erneut erfassen",
+     "Stich mit der linken Spitze von vorn in die grüne Masche."
+    ],
+    [
+     19.6,
+     "Beidseitig öffnen",
+     "Weite die grüne Schlinge, bis sie die gelbe Masche umschließt."
+    ],
+    [
+     22.2,
+     "Abheben",
+     "Halte Gelb fest. Hebe Grün über Gelb und die rechte Spitze."
+    ],
+    [
+     28.4,
+     "Letzte Masche",
+     "Ziehe die Schlinge lang und nimm die Nadel heraus. Lass beim Abschneiden eine Handspanne Faden."
+    ],
+    [
+     31.65,
+     "Ende sichern",
+     "Führe das Ende von hinten durch die gelbe Schlinge nach vorn und ziehe es fest."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "maschen-abketten",
+   "headline": "Maschen rechts abketten",
+   "description": "Hebe die erste Masche über die zweite und wiederhole den Schritt bis zum Reihenende. Sichere die letzte Schlinge mit dem Fadenende."
+  },
+  {
+   "id": "09",
+   "title": "Zunehmen",
+   "subtitle": "Vorn und hinten einstechen · KFB",
+   "duration": 10,
+   "steps": [
+    [
+     0,
+     "Vorn einstechen",
+     "Stricke rechts und lass die alte Masche links liegen."
+    ],
+    [
+     7,
+     "Masche sichern",
+     "Schiebe die neue Masche auf den rechten Nadelschaft."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Hinten einstechen",
+     "Stich hinten in dieselbe Masche. Lege den Faden um und hole eine zweite Schlinge durch."
+    ],
+    [
+     "Abgleiten lassen",
+     "Lass die alte Masche links abgleiten. Aus einer wurden zwei."
+    ]
+   ],
+   "slug": "maschen-zunehmen-kfb",
+   "headline": "Aus einer Masche zwei herausstricken (KFB)",
+   "description": "Stricke einmal in das vordere und einmal in das hintere Maschenglied. Erst danach lässt du die alte Masche von der linken Nadel gleiten."
+  },
+  {
+   "id": "10",
+   "title": "Abnehmen",
+   "subtitle": "Zwei rechts zusammenstricken · K2tog",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "Zwei auswählen",
+     "Schiebe zwei Maschen an der linken Spitze zusammen."
+    ],
+    [
+     3,
+     "Beide erfassen",
+     "Stich vorn zuerst in die zweite (blau), dann in die erste Masche (lila)."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Einmal umlegen",
+     "Hole eine Schlinge durch beide Maschen."
+    ],
+    [
+     "Beide abheben",
+     "Lass beide alten Maschen abgleiten. Rechts bleibt eine neue."
+    ]
+   ],
+   "slug": "rechts-zusammenstricken",
+   "headline": "Zwei Maschen rechts zusammenstricken (K2tog)",
+   "description": "Für eine rechts geneigte Abnahme stichst du durch zwei Maschen. Lerne die Reihenfolge und ziehe eine einzige Schlinge durch beide Maschen."
+  },
+  {
+   "id": "11",
+   "title": "Zopfmuster",
+   "subtitle": "Zwei Maschen vor die Arbeit legen",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Zwei aufnehmen",
+     "Führe die Zopfnadel durch die ersten beiden korallfarbenen Maschen, ohne sie zu stricken."
+    ],
+    [
+     4.3,
+     "Vorn halten",
+     "Ziehe die linke Nadel aus beiden Maschen. Halte die Zopfnadel vor der Arbeit."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Erste blaue Masche",
+     "Hole den gelben Arbeitsfaden mit der rechten Nadel durch die erste blaue Masche."
+    ],
+    [
+     "Zweite blaue Masche",
+     "Stricke die zweite blaue Masche rechts. Beide neuen Maschen bleiben rechts."
+    ],
+    [
+     "Nadeln wechseln",
+     "Lege die leere Nadel weg. Nimm die Zopfnadel mit den korallfarbenen Maschen nach links."
+    ],
+    [
+     "Erste Masche in Koralle",
+     "Stricke von der Zopfnadel rechts ab. Koralle kreuzt vor Blau."
+    ],
+    [
+     "Kreuzung abschließen",
+     "Stricke die zweite Masche in Koralle. Vier Maschen liegen rechts in neuer Reihenfolge."
+    ]
+   ],
+   "slug": "zopfmuster",
+   "headline": "Einen Zopf über vier Maschen stricken",
+   "description": "Lege zwei Maschen auf einer Zopfnadel vor die Arbeit. Stricke die nächsten zwei und danach die stillgelegten Maschen für eine linke Verkreuzung."
+  },
+  {
+   "id": "12",
+   "title": "Lochmuster",
+   "subtitle": "Ein Umschlag, zwei rechts zusammen",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "Faden nach vorn",
+     "Führe Gelb vor dem Einstechen zwischen den Nadeln nach vorn."
+    ],
+    [
+     2.7,
+     "Umschlag",
+     "Lege den Faden über die rechte Nadel nach hinten. Lass den Umschlag liegen."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Zwei erfassen",
+     "Stich vorn durch Blau, dann Lila. Der Umschlag bleibt rechts."
+    ],
+    [
+     "Umlegen",
+     "Schiebe den Umschlag zurück und lege denselben gelben Faden um die Spitze."
+    ],
+    [
+     "Durchholen",
+     "Hole die neue Masche durch beide alten Maschen. Halte den Umschlag fest."
+    ],
+    [
+     "Abgleiten lassen",
+     "Lass beide Maschen abgleiten. Der Umschlag gleicht die Abnahme aus und bildet ein Loch."
+    ]
+   ],
+   "slug": "lochmuster",
+   "headline": "Lochmuster mit Umschlag und Abnahme",
+   "description": "Ein Umschlag bildet ein kleines Loch. Stricke daneben zwei Maschen rechts zusammen, damit die Maschenzahl gleich bleibt."
+  },
+  {
+   "id": "13",
+   "title": "Fair Isle",
+   "subtitle": "Zwei Farben auf der Rückseite mitführen",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Mit Koralle beginnen",
+     "Stricke eine Masche in Koralle. Blau hängt hinten locker."
+    ],
+    [
+     6.75,
+     "Blau aufnehmen",
+     "Lass Koralle hinten. Halte beim Aufnehmen von Blau den Maschenabstand ein."
+    ],
+    [
+     9,
+     "Blau stricken",
+     "Stich rechts ein, lege Blau um und hole den Faden durch."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Noch eine blaue Masche",
+     "Stricke eine weitere in Blau. Führe Koralle ungeschnitten hinten mit."
+    ],
+    [
+     "Zurück zu Koralle",
+     "Verteile beide blauen Maschen rechts. Nimm Koralle hinten locker auf."
+    ],
+    [
+     "Letzte Masche",
+     "Stricke eine Masche in Koralle. Hinter den blauen Maschen liegt ein Spannfaden."
+    ],
+    [
+     "Rückseite prüfen",
+     "Der Spannfaden hinter den blauen Maschen darf das Gestrick nicht zusammenziehen."
+    ]
+   ],
+   "slug": "fair-isle",
+   "headline": "Fäden beim Fair-Isle-Stricken mitführen",
+   "description": "Wechsle zwischen zwei Farben und verteile die Maschen auf der rechten Nadel. So spannen die Fäden auf der Rückseite nicht."
+  },
+  {
+   "id": "14",
+   "title": "Intarsien",
+   "subtitle": "Getrennte Fäden am Farbwechsel verkreuzen",
+   "duration": 15.75,
+   "steps": [
+    [
+     0,
+     "Zwei Knäuel",
+     "Nimm pro Farbfläche ein Knäuel. Stricke die erste Masche in Koralle."
+    ],
+    [
+     9,
+     "Bis zum Wechsel",
+     "Stricke noch eine in Koralle. Blau wartet am Rand seiner Fläche."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Fäden kreuzen",
+     "Lass Koralle hinten hängen. Hole Blau unter Koralle hervor, um die Flächen zu verbinden."
+    ],
+    [
+     "Mit Blau beginnen",
+     "Stricke die erste blaue Masche. Ziehe beide Fäden leicht an, damit kein Loch entsteht."
+    ],
+    [
+     "Weiterstricken",
+     "Stricke noch eine blaue Masche. Lass Koralle am Übergang."
+    ],
+    [
+     "Übergang prüfen",
+     "Hinten treffen sich die Fäden nur am Übergang. Kreuze sie dort auch in der Rückreihe."
+    ]
+   ],
+   "slug": "intarsien",
+   "headline": "Beim Intarsienstricken die Fäden verkreuzen",
+   "description": "Verwende für jede Farbfläche ein eigenes Knäuel. Hole den neuen Faden unter dem alten hervor, damit an der Grenze kein Loch entsteht."
+  },
+  {
+   "id": "15",
+   "title": "Rundstricken",
+   "subtitle": "Zur Runde schließen",
+   "duration": 6,
+   "steps": [
+    [
+     0,
+     "Rand prüfen",
+     "Die Anschlagkante zeigt entlang des Seils in dieselbe Richtung. Löse jede Verdrehung."
+    ],
+    [
+     1,
+     "Anfang markieren",
+     "Setze einen Markierer auf die rechte Nadel. Der Faden kommt von der letzten Masche rechts."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Schließen",
+     "Wende nicht. Stricke die erste Masche der linken Nadel mit dem korallfarbenen Faden von rechts."
+    ],
+    [
+     "Lücke schließen",
+     "Halte die neue Masche rechts und ziehe den Faden am Übergang behutsam an."
+    ],
+    [
+     "Zweite Masche",
+     "Stricke in derselben Richtung rechts weiter. Der Markierer bleibt hinter der ersten Masche."
+    ],
+    [
+     "Weiterstricken",
+     "Wende nicht. Hebe den Markierer beim nächsten Erreichen auf die rechte Nadel."
+    ]
+   ],
+   "slug": "zur-runde-schliessen",
+   "headline": "Maschen zur Runde schließen",
+   "description": "Prüfe die Anschlagkante auf Verdrehungen. Markiere den Rundenanfang und stricke die erste Masche mit dem Faden der letzten Masche."
+  },
+  {
+   "id": "16",
+   "title": "Fallmasche retten",
+   "subtitle": "Zwei Querfäden mit der Häkelnadel hochholen",
+   "duration": 5.4,
+   "steps": [
+    [
+     0,
+     "Fallmasche finden",
+     "Über der gefallenen Masche in Koralle liegen zwei Querfäden. Beginne unten mit Gelb."
+    ],
+    [
+     1.9,
+     "Von vorn einstechen",
+     "Führe die Häkelnadel durch die offene korallfarbene Schlinge nach hinten."
+    ],
+    [
+     3.7,
+     "Gelb fassen",
+     "Greife hinter den nächsten Querfaden und fasse nur Gelb."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Durchziehen",
+     "Senke die Fadenmitte zur korallfarbenen Schlinge und ziehe sie nach vorn durch."
+    ],
+    [
+     "Anheben",
+     "Hebe die Nadel. Über der korallfarbenen Masche bildet Gelb eine neue Schlinge."
+    ],
+    [
+     "Nächster Querfaden",
+     "Greife durch die gelbe Schlinge und fasse oben den blauen Faden."
+    ],
+    [
+     "Erneut durchziehen",
+     "Ziehe Blau durch Gelb nach vorn. Halte das Gestrick seitlich fest."
+    ],
+    [
+     "Zur Nadel heben",
+     "Hebe die blaue Schlinge an. Öffne sie, ohne die Schenkel zu verdrehen."
+    ],
+    [
+     "Zurücksetzen",
+     "Stich links durch die mit Gelb verbundene blaue Masche. Ziehe die Häkelnadel nach vorn heraus."
+    ]
+   ],
+   "slug": "fallmasche-retten",
+   "headline": "Eine rechte Fallmasche mit der Häkelnadel retten",
+   "description": "Fange die offene Schlinge auf und ziehe die beiden Querfäden von unten nach oben hindurch. Setze die Masche zurück auf die Stricknadel."
+  },
+  {
+   "id": "17",
+   "title": "Masche korrigieren",
+   "subtitle": "Eine rechte Masche zurückstricken",
+   "duration": 8,
+   "steps": [
+    [
+     0,
+     "Letzte Masche suchen",
+     "Finde die lila Masche unter der letzten korallfarbenen Masche rechts."
+    ],
+    [
+     4,
+     "Untere Masche fassen",
+     "Stich links in die alte Masche und sichere sie auf der Nadel."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Faden zurückziehen",
+     "Ziehe die rechte Nadel heraus und ziehe Koralle vorsichtig zurück."
+    ],
+    [
+     "Neu stricken",
+     "Prüfe die Lage der lila Masche links und stricke sie erneut."
+    ]
+   ],
+   "slug": "masche-zurueckstricken",
+   "headline": "Eine rechte Masche zurückstricken",
+   "description": "Fasse mit der linken Nadel die Masche unter der zuletzt gestrickten Masche. Ziehe den Faden vorsichtig heraus und stricke die Masche erneut."
+  },
+  {
+   "id": "18",
+   "title": "Strickschrift lesen",
+   "subtitle": "Vier Reihen und ein Mustersatz",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Unten rechts beginnen",
+     "Ein Feld pro Masche, eine Farbe pro Garn. Lies die unterste Hinreihe von rechts nach links."
+    ],
+    [
+     6,
+     "Eine Reihe höher",
+     "Stricke links die letzte Masche. Wende und gehe am selben Rand ein Feld hoch. Der Pfeil zeigt nach rechts."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Rückreihe",
+     "Lies von links nach rechts. Stricke pro Feld eine Masche in der gezeigten Farbe."
+    ],
+    [
+     "Rechts wenden",
+     "Wende rechts und gehe ein Feld hoch. Lies jetzt von rechts nach links."
+    ],
+    [
+     "Hinreihe",
+     "Lies wieder von rechts nach links. Alle acht Felder sind korallfarben."
+    ],
+    [
+     "Links wenden",
+     "Stricke die letzte Masche und wende. Beginne die nächste Reihe ganz links."
+    ],
+    [
+     "Vierte Reihe",
+     "Lies auf der Rückseite von links nach rechts. Vergleiche die Farbfolgen beider Hälften."
+    ],
+    [
+     "Mustersatz finden",
+     "Der Rahmen zeigt vier Maschen. Stricke das Motiv zweimal über acht Maschen."
+    ]
+   ],
+   "slug": "strickschrift-lesen",
+   "headline": "Eine Strickschrift in Reihen lesen",
+   "description": "Verfolge vier Reihen eines Farbmusters. Wechsle beim Wenden die Leserichtung und finde den Rapport über vier Maschen."
+  }
+ ],
+ "es": [
+  {
+   "id": "00",
+   "title": "Primer punto",
+   "subtitle": "Nudo corredizo",
+   "duration": 16,
+   "steps": [
+    [
+     0,
+     "Una hebra",
+     "Deja el cabo a la izquierda y el ovillo a la derecha."
+    ],
+    [
+     1.8,
+     "Forma un aro",
+     "Cruza el hilo. Pasa la hebra del ovillo por detrás del aro."
+    ],
+    [
+     4,
+     "Sujeta por detrás",
+     "Pellizca el centro de la hebra tras el aro sin tirar del cabo."
+    ],
+    [
+     5.55,
+     "Tira hacia ti",
+     "Saca el doblez por el primer aro para formar otro delante."
+    ],
+    [
+     9,
+     "Introduce la aguja",
+     "Pasa por el nuevo aro. La hebra izquierda queda delante y la derecha detrás."
+    ],
+    [
+     11.6,
+     "Ajusta el nudo",
+     "Acércalo a la aguja dejando que el punto se deslice."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "nudo-corredizo",
+   "headline": "Cómo hacer un nudo corredizo",
+   "description": "Cruza la hebra, saca un segundo bucle por el primero y pásalo a la aguja. Aprende a ajustar el nudo sin apretarlo demasiado."
+  },
+  {
+   "id": "01",
+   "title": "Montaje",
+   "subtitle": "Montaje tejido",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Inserta la aguja",
+     "Deja el cabo a la izquierda. Inserta la aguja derecha de delante hacia atrás."
+    ],
+    [
+     5,
+     "Rodea la punta",
+     "Afloja el hilo y rodea por fuera la punta derecha."
+    ],
+    [
+     8,
+     "Saca la lazada",
+     "Lleva la nueva lazada hacia ti. Mantén el primer punto en la aguja izquierda."
+    ],
+    [
+     12,
+     "Pasa a la izquierda",
+     "Introduce la punta izquierda en la nueva lazada junto al primer punto."
+    ],
+    [
+     16,
+     "Dos puntos",
+     "Saca la aguja derecha. Quedan dos puntos del mismo hilo a la izquierda."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "montar-puntos",
+   "headline": "Cómo montar puntos tejiendo",
+   "description": "Saca un nuevo bucle a través del primer punto y colócalo en la aguja izquierda. Repite el movimiento para formar el borde de montaje."
+  },
+  {
+   "id": "02",
+   "title": "Punto derecho",
+   "subtitle": "Envuelve y saca el punto",
+   "duration": 24,
+   "steps": [
+    [
+     0,
+     "Prepara",
+     "Deja la hebra detrás de la labor. Acerca el primer punto morado a la punta."
+    ],
+    [
+     2.8,
+     "Inserta la aguja derecha",
+     "Pasa la aguja verde por debajo de la hebra delantera hacia atrás."
+    ],
+    [
+     9.8,
+     "Levanta la hebra",
+     "Deja holgura a la derecha. Sube el hilo por detrás de la aguja verde."
+    ],
+    [
+     11.55,
+     "Rodea la punta",
+     "Pasa el hilo por fuera de la punta verde hacia delante."
+    ],
+    [
+     13.03,
+     "Ajusta la lazada",
+     "Tira suavemente a la derecha hasta apoyar el hilo en la aguja verde."
+    ],
+    [
+     14.4,
+     "Saca el punto",
+     "Baja la punta y saca la hebra hacia ti por el punto morado."
+    ],
+    [
+     19.6,
+     "Suelta el punto",
+     "Deja caer solo el punto anterior de la aguja izquierda. El nuevo queda a la derecha."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "punto-derecho",
+   "headline": "Cómo tejer el punto derecho",
+   "description": "Deja la hebra detrás, introduce la aguja derecha, rodea la punta con la hebra y saca el nuevo punto paso a paso."
+  },
+  {
+   "id": "03",
+   "title": "Tres puntos seguidos",
+   "subtitle": "De un punto al siguiente",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Primer punto",
+     "Hay cinco a la izquierda. Inserta la aguja derecha y envuélvela con el hilo."
+    ],
+    [
+     6,
+     "Tira hacia ti",
+     "Saca el nuevo punto y suelta el anterior de la punta izquierda."
+    ],
+    [
+     10,
+     "Avanza",
+     "Desliza el punto nuevo por la aguja derecha. Acerca el siguiente morado a la punta."
+    ],
+    [
+     12,
+     "Segundo punto",
+     "Conserva el punto en la derecha e inserta la aguja en el siguiente morado."
+    ],
+    [
+     16,
+     "Termina el segundo",
+     "Envuelve, saca la hebra hacia ti y suelta el punto anterior."
+    ],
+    [
+     20,
+     "Haz sitio",
+     "Desliza ambos puntos nuevos a la derecha. Quedan tres a la izquierda."
+    ],
+    [
+     22,
+     "Tercer punto",
+     "Observa el mismo movimiento sin pausas."
+    ],
+    [
+     29,
+     "Cuenta",
+     "Dos a la izquierda y tres a la derecha. Siguen siendo cinco."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "tres-puntos-del-derecho",
+   "headline": "Cómo tejer tres puntos del derecho seguidos",
+   "description": "Desliza el punto tejido por la aguja derecha y acerca el siguiente a la punta. Al terminar, cuenta los puntos de las dos agujas."
+  },
+  {
+   "id": "04",
+   "title": "Punto revés",
+   "subtitle": "Hebra delante",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Hebra delante",
+     "Pasa la hebra entre las agujas hacia ti."
+    ],
+    [
+     3,
+     "De derecha a izquierda",
+     "Inserta la aguja derecha por la hebra delantera de derecha a izquierda."
+    ],
+    [
+     7,
+     "Envuelve",
+     "Rodea la punta derecha con la hebra delantera."
+    ],
+    [
+     11,
+     "Tira hacia atrás",
+     "Con la punta derecha saca la nueva lazada por el punto hacia atrás."
+    ],
+    [
+     15,
+     "Suelta el punto",
+     "Suelta el punto de la izquierda. Se forma un relieve delante."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "punto-reves",
+   "headline": "Cómo tejer el punto revés",
+   "description": "Pasa la hebra entre las agujas hacia delante. Fíjate en cómo entra la aguja derecha y sale el nuevo punto hacia atrás."
+  },
+  {
+   "id": "05",
+   "title": "Cambio de color",
+   "subtitle": "Dos colores en una vuelta",
+   "duration": 28,
+   "steps": [
+    [
+     0,
+     "Termina el grupo",
+     "Teje del derecho el último punto en coral."
+    ],
+    [
+     11.25,
+     "Toma el azul",
+     "Deja el punto coral a la derecha. Suelta la hebra coral y toma la azul por detrás."
+    ],
+    [
+     15,
+     "Nuevo grupo",
+     "Entra en el siguiente punto morado y envuelve la aguja derecha con azul."
+    ],
+    [
+     21.25,
+     "Primer punto azul",
+     "Saca el azul hacia ti sin tensar la hebra de atrás."
+    ],
+    [
+     26.25,
+     "Misma vuelta",
+     "Ambos colores quedan a la derecha. Sigue con azul."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "cambiar-de-color",
+   "headline": "Cómo cambiar de color a mitad de una vuelta",
+   "description": "Termina el último punto en coral y recoge la hebra azul. Empieza el nuevo grupo sin tensar la hebra que queda por detrás."
+  },
+  {
+   "id": "06",
+   "title": "Fin de vuelta y giro",
+   "subtitle": "Empieza otra vuelta",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "Último punto",
+     "Teje del derecho el último punto. Quedan tres a la derecha."
+    ],
+    [
+     11.25,
+     "Cambia de mano",
+     "El punto morado queda en el tejido. Gira y toma la aguja verde con tres puntos en la mano izquierda."
+    ],
+    [
+     16.25,
+     "Hebra detrás",
+     "Pasa la hebra hacia atrás entre las agujas para tejer el orillo del derecho."
+    ],
+    [
+     18.75,
+     "Nueva vuelta",
+     "Entra por la hebra delantera y envuelve la nueva aguja derecha."
+    ],
+    [
+     25,
+     "Primer punto",
+     "Saca la nueva lazada hacia ti y suelta el punto anterior."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "girar-el-tejido",
+   "headline": "Cómo girar la labor al terminar una vuelta",
+   "description": "Teje el último punto, cambia las agujas de mano y pasa la hebra hacia atrás entre las puntas. Evita crear un punto extra al girar."
+  },
+  {
+   "id": "07",
+   "title": "Punto bobo",
+   "subtitle": "Teje del derecho en ambas caras",
+   "duration": 63,
+   "steps": [
+    [
+     0,
+     "Primer punto",
+     "Hebra detrás. Entra en el punto morado con la derecha, envuelve y saca el hilo."
+    ],
+    [
+     9,
+     "Continúa",
+     "Deja el punto nuevo a la derecha. Teje igual el siguiente morado."
+    ],
+    [
+     18,
+     "En el borde",
+     "Teje el último del derecho. Hay tres puntos coral a la derecha."
+    ],
+    [
+     27,
+     "Gira",
+     "Pasa la aguja con los puntos a la izquierda. El amarillo representa el mismo hilo al volver."
+    ],
+    [
+     33,
+     "Vuelta de regreso",
+     "Hebra detrás. Saca una nueva lazada por el primer punto coral."
+    ],
+    [
+     42,
+     "Segundo punto",
+     "Sigue tejiendo del derecho por el revés de la labor. Abajo aparece un relieve."
+    ],
+    [
+     51,
+     "Termina la vuelta",
+     "Teje el último del derecho y gira. Dos vueltas forman un surco."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "punto-bobo",
+   "headline": "Cómo tejer punto bobo o punto musgo",
+   "description": "Teje todos los puntos del derecho en las vueltas de ida y de vuelta. Observa cómo se forma un cordón por cada dos vueltas."
+  },
+  {
+   "id": "08",
+   "title": "Cierre de puntos",
+   "subtitle": "Pasa el primer punto sobre el segundo",
+   "duration": 39,
+   "steps": [
+    [
+     0,
+     "Toma el primero",
+     "Teje dos del derecho. Inserta la aguja izquierda por delante en el primero de la derecha."
+    ],
+    [
+     3.6,
+     "Abre el punto",
+     "Levanta el punto coral con una hebra delante y otra detrás."
+    ],
+    [
+     6.2,
+     "Pasa por encima",
+     "Rodea el punto verde con el coral y pásalo por encima de la punta derecha."
+    ],
+    [
+     11.5,
+     "Un punto más",
+     "Teje el siguiente punto a la aguja derecha. Aquí se ve en amarillo."
+    ],
+    [
+     16,
+     "Vuelve a tomar",
+     "Introduce la punta izquierda por delante en el punto verde."
+    ],
+    [
+     19.6,
+     "Abre ambos lados",
+     "Amplía el punto verde hasta que rodee al amarillo."
+    ],
+    [
+     22.2,
+     "Suelta",
+     "Mantén el amarillo y pasa el verde sobre él y la punta derecha."
+    ],
+    [
+     28.4,
+     "Último punto",
+     "Alarga el aro y retira la aguja. Corta el hilo dejando un palmo."
+    ],
+    [
+     31.65,
+     "Asegura el cabo",
+     "Pásalo de atrás hacia delante por el aro amarillo y aprieta."
+    ]
+   ],
+   "textSteps": [],
+   "slug": "cerrar-puntos",
+   "headline": "Cómo cerrar los puntos del derecho",
+   "description": "Pasa el primer punto por encima del segundo para formar el borde de cierre. Repite hasta el final y asegura el último bucle con la hebra."
+  },
+  {
+   "id": "09",
+   "title": "Aumento",
+   "subtitle": "Tejer por delante y detrás · KFB",
+   "duration": 10,
+   "steps": [
+    [
+     0,
+     "Teje por delante",
+     "Teje del derecho dejando el punto anterior en la izquierda."
+    ],
+    [
+     7,
+     "Conserva el punto",
+     "Desliza el nuevo punto por la aguja derecha."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Teje por detrás",
+     "Entra por la hebra trasera del mismo punto. Envuelve y saca otro punto."
+    ],
+    [
+     "Suelta",
+     "Suelta el punto de la izquierda. De uno has hecho dos."
+    ]
+   ],
+   "slug": "aumento-kfb",
+   "headline": "Cómo tejer dos puntos en uno (KFB)",
+   "description": "Teje el mismo punto por la hebra delantera y luego por la trasera. Suelta el punto original solo cuando tengas los dos nuevos."
+  },
+  {
+   "id": "10",
+   "title": "Disminución",
+   "subtitle": "Dos juntos del derecho · K2tog",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "Elige dos",
+     "Junta dos puntos en la punta izquierda."
+    ],
+    [
+     3,
+     "Atraviesa ambos",
+     "Entra por las hebras delanteras del segundo (azul) y luego del primero (morado)."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Envuelve una vez",
+     "Saca una sola lazada por ambos puntos."
+    ],
+    [
+     "Suelta ambos",
+     "Suelta los dos puntos anteriores. Queda uno nuevo a la derecha."
+    ]
+   ],
+   "slug": "dos-puntos-juntos",
+   "headline": "Cómo tejer dos puntos juntos del derecho (K2tog)",
+   "description": "Haz una disminución inclinada a la derecha. Aprende en qué punto entra primero la aguja y cómo sacar un solo bucle a través de ambos."
+  },
+  {
+   "id": "11",
+   "title": "Trenza",
+   "subtitle": "Cruza dos puntos por delante",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Toma dos",
+     "Pasa la aguja auxiliar por los dos primeros puntos coral sin tejerlos."
+    ],
+    [
+     4.3,
+     "Deja delante",
+     "Saca la aguja izquierda de ambos puntos. Deja la auxiliar delante."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Primer punto azul",
+     "Saca la hebra amarilla con la aguja derecha por el primer punto azul."
+    ],
+    [
+     "Segundo punto azul",
+     "Teje el otro azul del derecho. Deja ambos puntos nuevos a la derecha."
+    ],
+    [
+     "Cambia de aguja",
+     "Aparta la aguja vacía. Toma la auxiliar con los puntos coral en la mano izquierda."
+    ],
+    [
+     "Primer punto coral",
+     "Teje del derecho desde la auxiliar. El coral cruza por delante del azul."
+    ],
+    [
+     "Termina el cruce",
+     "Teje el segundo coral. Hay cuatro puntos a la derecha en el nuevo orden."
+    ]
+   ],
+   "slug": "trenza-de-cuatro-puntos",
+   "headline": "Cómo tejer una trenza de cuatro puntos",
+   "description": "Deja dos puntos en una aguja auxiliar por delante de la labor. Teje los dos siguientes y luego los dos en espera para cruzar hacia la izquierda."
+  },
+  {
+   "id": "12",
+   "title": "Calado",
+   "subtitle": "Una lazada y dos juntos del derecho",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "Hebra delante",
+     "Pasa el amarillo hacia ti entre las agujas antes de insertar la derecha."
+    ],
+    [
+     2.7,
+     "Lazada",
+     "Pasa la hebra sobre la aguja derecha hacia atrás. Conserva la lazada."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Toma dos",
+     "Entra por delante en el azul y luego el morado. Mantén la lazada en la derecha."
+    ],
+    [
+     "Envuelve",
+     "Aleja la lazada de la punta derecha. Rodea esa punta con el mismo hilo amarillo."
+    ],
+    [
+     "Saca el punto",
+     "Pasa por ambos puntos sin perder la lazada."
+    ],
+    [
+     "Suelta ambos",
+     "La lazada compensa la disminución y forma el calado al soltar ambos puntos."
+    ]
+   ],
+   "slug": "punto-calado",
+   "headline": "Cómo hacer un calado con una lazada",
+   "description": "Combina una lazada con dos puntos juntos del derecho. La lazada forma un pequeño orificio y la disminución mantiene el número de puntos."
+  },
+  {
+   "id": "13",
+   "title": "Fair Isle",
+   "subtitle": "Lleva dos colores por detrás",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "Empieza en coral",
+     "Teje uno del derecho en coral. Deja el azul suelto detrás."
+    ],
+    [
+     6.75,
+     "Toma el azul",
+     "Deja el coral detrás. Mantén la separación de los puntos al tomar el azul."
+    ],
+    [
+     9,
+     "Teje en azul",
+     "Inserta la derecha, envuelve con azul y saca la hebra."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Otro punto azul",
+     "Teje otro en azul llevando el coral por detrás sin cortarlo."
+    ],
+    [
+     "Vuelve al coral",
+     "Separa los dos puntos azules a la derecha. Toma el coral sin tensarlo."
+    ],
+    [
+     "Último punto",
+     "Teje uno en coral. La hebra pasa por detrás de los dos azules."
+    ],
+    [
+     "Revisa el revés",
+     "El hilo coral debe cruzar ambos puntos azules sin fruncir el tejido."
+    ]
+   ],
+   "slug": "fair-isle",
+   "headline": "Cómo llevar las hebras en el tejido Fair Isle",
+   "description": "Alterna dos colores en la misma vuelta. Separa los puntos en la aguja derecha para que la hebra que pasa por detrás no frunza la labor."
+  },
+  {
+   "id": "14",
+   "title": "Intarsia",
+   "subtitle": "Cruza las hebras en el cambio de color",
+   "duration": 15.75,
+   "steps": [
+    [
+     0,
+     "Dos ovillos",
+     "Usa uno por bloque de color. Teje el primer punto coral."
+    ],
+    [
+     9,
+     "Llega al cambio",
+     "Teje otro en coral. El azul espera al borde de su zona."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Cruza las hebras",
+     "Deja el coral detrás. Saca el azul por debajo del coral para unir ambos bloques."
+    ],
+    [
+     "Empieza en azul",
+     "Teje el primer punto azul. Ajusta suavemente ambas hebras para evitar un hueco."
+    ],
+    [
+     "Continúa",
+     "Teje otro punto azul. Deja el coral en la unión."
+    ],
+    [
+     "Revisa la unión",
+     "Por detrás los hilos solo se unen en el cambio de color. Crúzalos ahí al volver."
+    ]
+   ],
+   "slug": "intarsia",
+   "headline": "Cómo unir colores en intarsia",
+   "description": "Usa un ovillo distinto para cada bloque de color. Recoge la hebra nueva por debajo de la anterior para evitar huecos en la unión."
+  },
+  {
+   "id": "15",
+   "title": "Tejido circular",
+   "subtitle": "Une la primera vuelta",
+   "duration": 6,
+   "steps": [
+    [
+     0,
+     "Revisa el borde",
+     "Orienta el borde del montaje en la misma dirección a lo largo del cable. Deshaz los giros."
+    ],
+    [
+     1,
+     "Marca el inicio",
+     "Coloca un marcador en la aguja derecha. La hebra sale del último punto de la derecha."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Une",
+     "Sin girar, teje del derecho el primer punto de la izquierda con el hilo coral del último de la derecha."
+    ],
+    [
+     "Cierra el hueco",
+     "Mantén el punto nuevo a la derecha. Ajusta la hebra en la unión sin apretar demasiado."
+    ],
+    [
+     "Segundo punto",
+     "Teje en la misma dirección. El marcador queda detrás del primer punto."
+    ],
+    [
+     "Sigue",
+     "Continúa sin girar. Al llegar al marcador, pásalo a la aguja derecha."
+    ]
+   ],
+   "slug": "tejer-en-circular",
+   "headline": "Cómo unir los puntos para tejer en circular",
+   "description": "Comprueba que el borde no esté retorcido, marca el inicio de la vuelta y teje el primer punto con la hebra que sale del último."
+  },
+  {
+   "id": "16",
+   "title": "Recuperar un punto",
+   "subtitle": "Sube dos hebras con un ganchillo",
+   "duration": 5.4,
+   "steps": [
+    [
+     0,
+     "Busca el punto",
+     "Hay dos hebras sobre el punto coral caído. Empieza por la amarilla de abajo."
+    ],
+    [
+     1.9,
+     "Entra por delante",
+     "Introduce el ganchillo de delante hacia atrás por el aro coral. Mantenlo abierto."
+    ],
+    [
+     3.7,
+     "Recoge el amarillo",
+     "Pasa por detrás de la hebra más cercana y toma solo la amarilla."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Saca la hebra",
+     "Baja el centro del hilo amarillo al aro coral y pásalo hacia ti por el aro."
+    ],
+    [
+     "Levanta",
+     "Sube el ganchillo. El amarillo forma un aro sobre el punto coral."
+    ],
+    [
+     "Siguiente hebra",
+     "Pasa por el aro amarillo y recoge la hebra azul de arriba."
+    ],
+    [
+     "Vuelve a sacar",
+     "Saca el azul por el amarillo hacia ti. Sujeta el tejido a ambos lados."
+    ],
+    [
+     "Sube a la aguja",
+     "Levanta el aro azul con el ganchillo y ábrelo sin retorcerlo."
+    ],
+    [
+     "Devuelve el punto",
+     "Pasa la aguja izquierda por el aro azul unido al amarillo. Saca el ganchillo hacia ti."
+    ]
+   ],
+   "slug": "recuperar-punto-caido",
+   "headline": "Cómo recuperar un punto caído con ganchillo",
+   "description": "Recoge el bucle suelto. Pasa las dos hebras horizontales por él, de abajo arriba, y devuelve el punto a la aguja sin retorcerlo."
+  },
+  {
+   "id": "17",
+   "title": "Deshacer un punto",
+   "subtitle": "Deshaz un punto del derecho",
+   "duration": 8,
+   "steps": [
+    [
+     0,
+     "Localiza el punto",
+     "Busca el punto morado bajo el último coral de la derecha."
+    ],
+    [
+     4,
+     "Recoge el inferior",
+     "Introduce la punta izquierda en el punto anterior y sujétalo."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Retira la hebra",
+     "Saca la aguja derecha mientras tiras suavemente del hilo coral."
+    ],
+    [
+     "Vuelve a tejer",
+     "Comprueba la orientación del punto morado en la izquierda y téjelo de nuevo."
+    ]
+   ],
+   "slug": "deshacer-un-punto",
+   "headline": "Cómo deshacer un punto del derecho",
+   "description": "Sujeta con la aguja izquierda el punto que está debajo del último que tejiste. Retira la hebra con cuidado y vuelve a tejer ese punto."
+  },
+  {
+   "id": "18",
+   "title": "Leer un gráfico",
+   "subtitle": "Cuatro vueltas en plano y una repetición",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "Empieza abajo a la derecha",
+     "Cada casilla es un punto y cada color un hilo. Por el derecho lee la fila inferior de derecha a izquierda."
+    ],
+    [
+     6,
+     "Sube una vuelta",
+     "Teje el último a la izquierda. Gira y sube una casilla en ese borde. La flecha apunta a la derecha."
+    ]
+   ],
+   "textSteps": [
+    [
+     "Revés",
+     "Lee de izquierda a derecha. Teje un punto del color de cada casilla."
+    ],
+    [
+     "Gira a la derecha",
+     "Gira en el borde derecho y sube una casilla. Sigue de derecha a izquierda."
+    ],
+    [
+     "Derecho",
+     "Vuelve a leer de derecha a izquierda. Las ocho casillas son de color coral."
+    ],
+    [
+     "Gira a la izquierda",
+     "Teje el último punto y gira. Sigue en el extremo izquierdo de la vuelta superior."
+    ],
+    [
+     "Cuarta vuelta",
+     "Por el revés avanza de izquierda a derecha. Compara los colores de ambas mitades."
+    ],
+    [
+     "Busca la repetición",
+     "El marco indica cuatro puntos. Repite el motivo dos veces en ocho puntos."
+    ]
+   ],
+   "slug": "leer-grafico-de-punto",
+   "headline": "Cómo leer un gráfico de punto en plano",
+   "description": "Sigue cuatro vueltas de un gráfico de colores. Cambia el sentido de lectura al girar la labor y localiza el motivo que se repite cada cuatro puntos."
+  }
+ ],
+ "ja": [
+  {
+   "id": "00",
+   "title": "最初の目",
+   "subtitle": "引き解け結び",
+   "duration": 16,
+   "steps": [
+    [
+     0,
+     "糸を準備",
+     "短い糸端を左、糸玉側を右に置きます。"
+    ],
+    [
+     1.8,
+     "輪を作る",
+     "糸を交差させ、糸玉側の糸を輪の後ろに置きます。"
+    ],
+    [
+     4,
+     "後ろの糸をつまむ",
+     "輪の後ろの糸の中央をつまみます。糸端は引きません。"
+    ],
+    [
+     5.55,
+     "手前に引く",
+     "つまんだ糸を輪から手前に引き出し、新しい輪を作ります。"
+    ],
+    [
+     9,
+     "針を通す",
+     "新しい輪に針を通します。左の糸は針の手前、右の糸は奥です。"
+    ],
+    [
+     11.6,
+     "結び目を整える",
+     "目が針の上で滑る程度に結び目を締めます。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "slip-knot",
+   "headline": "最初の目の作り方",
+   "description": "糸を交差させて輪を作り、もう一つの輪を引き出して針にかけます。引き解け結びをきつく締めすぎないように調整しましょう。"
+  },
+  {
+   "id": "01",
+   "title": "作り目",
+   "subtitle": "編みつける作り目",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "針を入れる",
+     "糸端を左にして、右針を最初の目の手前から奥へ入れます。"
+    ],
+    [
+     5,
+     "糸をかける",
+     "糸を少し緩め、右針の先を外側から回します。"
+    ],
+    [
+     8,
+     "引き出す",
+     "新しい輪を手前に引き出します。最初の目は左針に残します。"
+    ],
+    [
+     12,
+     "左針に移す",
+     "最初の目を残したまま、新しい輪に左針の先を通します。"
+    ],
+    [
+     16,
+     "2目の完成",
+     "右針を抜きます。左針に同じ糸で作った2目が残ります。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "tsukuri-me",
+   "headline": "編みながら作り目をする方法",
+   "description": "最初の目から新しい輪を引き出し、元の目を残したまま左針に移します。同じ動作を繰り返して、必要な数の目を作りましょう。"
+  },
+  {
+   "id": "02",
+   "title": "表編み",
+   "subtitle": "糸をかけて引き出す",
+   "duration": 24,
+   "steps": [
+    [
+     0,
+     "準備",
+     "糸を編み地の向こう側に置き、紫の目を針先に寄せます。"
+    ],
+    [
+     2.8,
+     "右針を入れる",
+     "緑の針を目の手前の糸の下から奥へ通します。"
+    ],
+    [
+     9.8,
+     "糸を持ち上げる",
+     "右側にゆとりを持たせ、緑の針の後ろで糸を持ち上げます。"
+    ],
+    [
+     11.55,
+     "針先を回る",
+     "緑の針先の外側から糸を手前に回します。"
+    ],
+    [
+     13.03,
+     "糸を整える",
+     "右の糸を軽く引き、緑の針に沿わせます。"
+    ],
+    [
+     14.4,
+     "目を引き出す",
+     "針先を下げ、紫の目から糸を手前に引き出します。"
+    ],
+    [
+     19.6,
+     "古い目を外す",
+     "左針から古い目だけを外します。新しい目は右針に残ります。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "omote-ami",
+   "headline": "表編みの編み方",
+   "description": "糸は向こう側に置きます。右針を入れ、糸をかけて新しい目を引き出すまでの動きを確認しましょう。"
+  },
+  {
+   "id": "03",
+   "title": "続けて3目編む",
+   "subtitle": "次の目への移り方",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "1目め",
+     "左針に5目あります。最初の目に右針を入れ、糸をかけます。"
+    ],
+    [
+     6,
+     "引き出す",
+     "新しい目を手前に引き出し、左針から古い目を外します。"
+    ],
+    [
+     10,
+     "次へ移る",
+     "編んだ目を右針の奥へ送り、次の紫の目を針先へ寄せます。"
+    ],
+    [
+     12,
+     "2目め",
+     "右針に目を残し、次の紫の目に針を入れます。"
+    ],
+    [
+     16,
+     "2目めの仕上げ",
+     "糸をかけて手前に引き出し、古い目を外します。"
+    ],
+    [
+     20,
+     "余裕を作る",
+     "新しい2目を右にずらします。左針には3目残ります。"
+    ],
+    [
+     22,
+     "3目め",
+     "同じ動作を続けて見てみましょう。"
+    ],
+    [
+     29,
+     "目数を確認",
+     "左針に2目、右針に3目で合計は5目のままです。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "omote-ami-sanme",
+   "headline": "表目を続けて3目編む方法",
+   "description": "編んだ目を右針の奥に送り、左針の次の目を針先に寄せます。3目編んだら、左右の針に残った目の合計を確かめましょう。"
+  },
+  {
+   "id": "04",
+   "title": "裏編み",
+   "subtitle": "糸を手前に置く",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "糸を手前に",
+     "両針の間から糸を手前に持ってきます。"
+    ],
+    [
+     3,
+     "右から左へ",
+     "目の手前の糸に右から左へ右針を入れます。"
+    ],
+    [
+     7,
+     "糸をかける",
+     "手前の糸を右針の先にかけます。"
+    ],
+    [
+     11,
+     "奥に引く",
+     "右針の先で新しい輪を目の奥に引き出します。"
+    ],
+    [
+     15,
+     "目を外す",
+     "左針から古い目を外すと手前に小さな横山ができます。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "ura-ami",
+   "headline": "裏編みの編み方",
+   "description": "針と針の間から糸を手前に移します。右針を入れる向きと、新しい目を向こう側に引き出す動きを確認しましょう。"
+  },
+  {
+   "id": "05",
+   "title": "色替え",
+   "subtitle": "同じ段で2色を使う",
+   "duration": 28,
+   "steps": [
+    [
+     0,
+     "グループの終わり",
+     "最後の目をコーラルで表編みします。"
+    ],
+    [
+     11.25,
+     "青に替える",
+     "目は右針に残し、コーラルの糸を離して後ろの青い糸を取ります。"
+    ],
+    [
+     15,
+     "次のグループ",
+     "次の紫の目に右針を入れて青い糸をかけます。"
+    ],
+    [
+     21.25,
+     "青の1目め",
+     "後ろの糸を張りすぎず、青い輪を手前に引き出します。"
+    ],
+    [
+     26.25,
+     "同じ段で続ける",
+     "右針に2色の目があります。青で編み進めます。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "irogae",
+   "headline": "段の途中で糸の色を替える方法",
+   "description": "コーラル色の最後の目を編み、裏で待たせていた青い糸に替えます。渡り糸を引き締めすぎないように次の目を編みましょう。"
+  },
+  {
+   "id": "06",
+   "title": "段の終わりと返し方",
+   "subtitle": "次の段の編み始め",
+   "duration": 30,
+   "steps": [
+    [
+     0,
+     "最後の目",
+     "左針の最後の目を表編みします。右針に3目あります。"
+    ],
+    [
+     11.25,
+     "持ち替える",
+     "締まった紫の目は編み地に残ります。編み地を返し、3目のある緑の針を左手に持ちます。"
+    ],
+    [
+     16.25,
+     "糸を奥へ",
+     "端の目も表編みします。両針の間から糸を奥に送ります。"
+    ],
+    [
+     18.75,
+     "次の段",
+     "手前の糸に針を入れ、新しい右針に糸をかけます。"
+    ],
+    [
+     25,
+     "1目め",
+     "新しい輪を手前に引き出し、古い目を外します。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "ami-ji-wo-kaesu",
+   "headline": "段の終わりで編み地を返す方法",
+   "description": "最後の目を編んでから針を持ち替えます。針の間から糸を向こう側へ移し、余分な輪を作らずに次の段を編み始めましょう。"
+  },
+  {
+   "id": "07",
+   "title": "ガーター編み",
+   "subtitle": "往復とも表編み",
+   "duration": 63,
+   "steps": [
+    [
+     0,
+     "1目め",
+     "糸を奥に置き、右針を紫の目に入れ、糸をかけて引き出します。"
+    ],
+    [
+     9,
+     "続けて編む",
+     "新しい目を右針に残し、次の紫の目も同じように編みます。"
+    ],
+    [
+     18,
+     "端まで編む",
+     "最後の目も表編みします。右針にコーラルの目が3目並びます。"
+    ],
+    [
+     27,
+     "返す",
+     "目のある針を左手に持ちます。戻りの段は同じ糸を黄色で示します。"
+    ],
+    [
+     33,
+     "戻りの段",
+     "再び糸を奥に置き、コーラルの最初の目から新しい輪を引き出します。"
+    ],
+    [
+     42,
+     "2目め",
+     "裏側も表編みを続けます。下に横の山が現れます。"
+    ],
+    [
+     51,
+     "段の終わり",
+     "最後の目を表編みして返します。2段で山が1つできます。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "garter-ami",
+   "headline": "ガーター編みの編み方",
+   "description": "往復編みで、表側も裏側も表目を編みます。編み地を返す動きと、2段で横にひと山できる様子を確認しましょう。"
+  },
+  {
+   "id": "08",
+   "title": "伏せ止め",
+   "subtitle": "最初の目を次の目にかぶせる",
+   "duration": 39,
+   "steps": [
+    [
+     0,
+     "最初の目を拾う",
+     "表編みを2目編み、右針の最初に編んだ目に左針を手前から入れます。"
+    ],
+    [
+     3.6,
+     "輪を広げる",
+     "コーラルの目を持ち上げます。片側は手前、もう片側は奥です。"
+    ],
+    [
+     6.2,
+     "かぶせる",
+     "緑の目をコーラルの輪で包み、右針の先を越えて外します。"
+    ],
+    [
+     11.5,
+     "次の目",
+     "次の目を表編みし、右針に移します。ここでは黄色で示します。"
+    ],
+    [
+     16,
+     "再び拾う",
+     "今度は緑の目に左針を手前から入れます。"
+    ],
+    [
+     19.6,
+     "両側を広げる",
+     "黄色の目を包めるまで緑の輪を広げます。"
+    ],
+    [
+     22.2,
+     "外す",
+     "黄色の目を残し、緑の目をかぶせて右針の先から外します。"
+    ],
+    [
+     28.4,
+     "最後の目",
+     "輪を伸ばして針を抜き、糸を手のひらひとつ分ほど残して切ります。"
+    ],
+    [
+     31.65,
+     "糸端を通す",
+     "黄色の輪に糸端を奥から手前へ通して引き締めます。"
+    ]
+   ],
+   "textSteps": [],
+   "slug": "fuse-dome",
+   "headline": "表目の伏せ止めの仕方",
+   "description": "先に編んだ目を次の目にかぶせて外し、端まで繰り返します。最後の輪に糸端を通して編み終わりを留めます。"
+  },
+  {
+   "id": "09",
+   "title": "増し目",
+   "subtitle": "前後に編み入れる · KFB",
+   "duration": 10,
+   "steps": [
+    [
+     0,
+     "手前を編む",
+     "表編みし、元の目を左針に残します。"
+    ],
+    [
+     7,
+     "新しい目を保つ",
+     "右針の奥に新しい目を送ります。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "奥を編む",
+     "同じ目の奥の糸に針を入れ、糸をかけて2つめの目を引き出します。"
+    ],
+    [
+     "外す",
+     "左針から古い目を外します。1目が2目になりました。"
+    ]
+   ],
+   "slug": "mashime-kfb",
+   "headline": "1目から2目を編み出す増し目（KFB）",
+   "description": "同じ目の手前の糸と向こう側の糸に順番に針を入れます。右針に2目できてから、元の目を左針から外しましょう。"
+  },
+  {
+   "id": "10",
+   "title": "減らし目",
+   "subtitle": "左上2目一度 · K2tog",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "2目を選ぶ",
+     "左針の先に2目を寄せます。"
+    ],
+    [
+     3,
+     "2目に通す",
+     "2目めの青、次に1目めの紫の順に手前の糸に針を通します。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "糸を1回かける",
+     "2目を一緒に編み、輪を1つ引き出します。"
+    ],
+    [
+     "2目を外す",
+     "元の2目を外します。右針には新しい1目が残ります。"
+    ]
+   ],
+   "slug": "herashime-k2tog",
+   "headline": "2目を一度に表編みする減らし目（K2tog）",
+   "description": "左針の2目にまとめて針を入れ、糸を1回かけて引き出す減らし目です。どちらの目から針を入れるか確認しましょう。"
+  },
+  {
+   "id": "11",
+   "title": "縄編み",
+   "subtitle": "2目を手前に休めて交差",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "2目取る",
+     "コーラルの最初の2目に縄編み針を通します。まだ編みません。"
+    ],
+    [
+     4.3,
+     "手前に休める",
+     "2目から左針を抜き、縄編み針を編み地の手前に置きます。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "青の1目め",
+     "右針で黄色の編み糸を青の最初の目から引き出します。"
+    ],
+    [
+     "青の2目め",
+     "もう1目も表編みし、新しい2目を右針に残します。"
+    ],
+    [
+     "針を持ち替える",
+     "空の針を置き、コーラルの目を休めた縄編み針を左手に持ちます。"
+    ],
+    [
+     "コーラルの1目め",
+     "縄編み針から表編みします。コーラルが青の手前で交差します。"
+    ],
+    [
+     "交差の完成",
+     "コーラルの2目めを編みます。右針に順番の入れ替わった4目が並びます。"
+    ]
+   ],
+   "slug": "nawa-ami",
+   "headline": "なわ編み針を使った4目の交差模様",
+   "description": "2目をなわ編み針に移して手前で休ませます。次の2目を編んでから、休ませた2目を編んで交差させましょう。"
+  },
+  {
+   "id": "12",
+   "title": "透かし編み",
+   "subtitle": "かけ目と2目一度",
+   "duration": 7,
+   "steps": [
+    [
+     0,
+     "糸を手前へ",
+     "右針を入れる前に、両針の間から黄色の糸を手前に出します。"
+    ],
+    [
+     2.7,
+     "かけ目",
+     "右針の上から糸を奥へ回し、できた輪を残します。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "2目を拾う",
+     "かけ目を右針に残し、青、紫の順に手前の糸に針を通します。"
+    ],
+    [
+     "糸をかける",
+     "かけ目を右針の奥に送り、同じ黄色の糸を針先にかけます。"
+    ],
+    [
+     "引き出す",
+     "かけ目を落とさず、2目から一緒に新しい目を引き出します。"
+    ],
+    [
+     "外す",
+     "左針から2目を外します。かけ目で目数が保たれ、透かし穴ができます。"
+    ]
+   ],
+   "slug": "sukashi-ami",
+   "headline": "かけ目と減らし目で作る透かし編み",
+   "description": "かけ目で小さな穴を作り、隣の2目を一度に編みます。段の目数を変えずに透かし模様を作る方法です。"
+  },
+  {
+   "id": "13",
+   "title": "フェアアイル",
+   "subtitle": "裏側に2色の糸を渡す",
+   "duration": 18,
+   "steps": [
+    [
+     0,
+     "コーラルで始める",
+     "コーラルで1目表編みし、青の糸を裏側で緩めておきます。"
+    ],
+    [
+     6.75,
+     "青を取る",
+     "コーラルを裏に置き、目の間隔を保って青の糸を取ります。"
+    ],
+    [
+     9,
+     "青で編む",
+     "右針を入れ、青の糸をかけて引き出します。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "もう1目",
+     "青でもう1目編み、コーラルの糸は切らずに裏に渡します。"
+    ],
+    [
+     "コーラルに戻す",
+     "右針の青い2目を広げ、裏からコーラルの糸を緩く取ります。"
+    ],
+    [
+     "最後の目",
+     "コーラルで1目表編みします。青い2目の裏に渡り糸ができます。"
+    ],
+    [
+     "裏側を確認",
+     "青の2目の裏を渡るコーラルの糸で編み地が縮んでいないか確認します。"
+    ]
+   ],
+   "slug": "fair-isle",
+   "headline": "フェアアイルの糸の渡し方",
+   "description": "同じ段で2色の糸を使い分けます。右針の目を広げて裏側の渡り糸にゆとりを持たせ、編み地の引きつれを防ぎましょう。"
+  },
+  {
+   "id": "14",
+   "title": "インターシャ",
+   "subtitle": "色の境で別の糸玉の糸を交差",
+   "duration": 15.75,
+   "steps": [
+    [
+     0,
+     "2つの糸玉",
+     "色の区画ごとに糸玉を用意します。コーラルで1目編みます。"
+    ],
+    [
+     9,
+     "境まで編む",
+     "コーラルでもう1目編みます。青の糸はその区画の端にあります。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "糸を交差する",
+     "コーラルを裏に置き、その下から青を取り出してつなぎます。"
+    ],
+    [
+     "青で編む",
+     "青の1目めを編み、穴が開かないように両方の糸を軽く引きます。"
+    ],
+    [
+     "編み進める",
+     "次の目も青で編みます。コーラルは裏に渡さず境に残します。"
+    ],
+    [
+     "境を確認",
+     "裏側で2本が合うのは色の境だけです。戻りの段もここで交差させます。"
+    ]
+   ],
+   "slug": "intarsia",
+   "headline": "インターシャで色の境目をつなぐ方法",
+   "description": "色のブロックごとに糸玉を用意します。前の糸の下から次の糸を拾い、色の境目に穴があかないようにつなぎます。"
+  },
+  {
+   "id": "15",
+   "title": "輪編み",
+   "subtitle": "最初の段を輪につなぐ",
+   "duration": 6,
+   "steps": [
+    [
+     0,
+     "端を確認",
+     "作り目の下端がコードに沿って同じ方向を向くようにし、ねじれを直します。"
+    ],
+    [
+     1,
+     "段の始まりに印",
+     "右針にマーカーを通します。編み糸は右端の最後の目から出ます。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "輪につなぐ",
+     "返さずに、右の最後の目から出たコーラルの糸で左の最初の目を表編みします。"
+    ],
+    [
+     "隙間を整える",
+     "新しい目を右針に保ち、つなぎ目の糸を締めすぎずに整えます。"
+    ],
+    [
+     "2目め",
+     "同じ方向に表編みします。マーカーは1目めの後ろに残します。"
+    ],
+    [
+     "そのまま続ける",
+     "返さずに編み進め、再びマーカーに来たら右針に移します。"
+    ]
+   ],
+   "slug": "wa-ami",
+   "headline": "輪針で作り目を輪につなぐ方法",
+   "description": "作り目がねじれていないことを確認し、段の始まりにマーカーを入れます。最後の目から続く糸で最初の目を編みましょう。"
+  },
+  {
+   "id": "16",
+   "title": "落とした目を拾う",
+   "subtitle": "かぎ針で表目を2段直す",
+   "duration": 5.4,
+   "steps": [
+    [
+     0,
+     "落とした目",
+     "コーラルの目の上に横糸が2本あります。下の黄色から始めます。"
+    ],
+    [
+     1.9,
+     "手前から入れる",
+     "コーラルの輪を広げ、手前から奥へかぎ針を通します。"
+    ],
+    [
+     3.7,
+     "黄色を拾う",
+     "一番近い横糸の裏にかぎ針を回し、黄色の糸だけを拾います。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "引き出す",
+     "黄色の糸の中央をコーラルの輪まで下げ、手前に引き出します。"
+    ],
+    [
+     "持ち上げる",
+     "かぎ針を上げます。コーラルの目の上に黄色の輪ができます。"
+    ],
+    [
+     "次の段",
+     "黄色の輪から奥にかぎ針を通し、上の青い糸を拾います。"
+    ],
+    [
+     "もう一度引く",
+     "編み地の両側を押さえ、黄色の目から青の糸を手前に引き出します。"
+    ],
+    [
+     "針に近づける",
+     "青い輪をかぎ針で持ち上げ、ねじらずに広げます。"
+    ],
+    [
+     "針に戻す",
+     "黄色とつながった青い目に左針を通し、かぎ針を手前に抜きます。"
+    ]
+   ],
+   "slug": "me-wo-hirou",
+   "headline": "落とした表目をかぎ針で拾う方法",
+   "description": "落ちた目をかぎ針で拾い、はしご状の横糸を下から順に2本引き上げます。目をねじらずに棒針に戻しましょう。"
+  },
+  {
+   "id": "17",
+   "title": "目を直す",
+   "subtitle": "表目を1目戻す",
+   "duration": 8,
+   "steps": [
+    [
+     0,
+     "最後の目",
+     "右針の最後のコーラルの目のすぐ下にある紫の目を探します。"
+    ],
+    [
+     4,
+     "下の目を拾う",
+     "左針の先を元の目に通し、しっかり保ちます。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "糸を戻す",
+     "右針を抜きながらコーラルの糸をそっと引き戻します。"
+    ],
+    [
+     "編み直す",
+     "左針の紫の目の向きを確かめてから編み直します。"
+    ]
+   ],
+   "slug": "hitome-hodoku",
+   "headline": "最後に編んだ表目を1目だけほどく方法",
+   "description": "直前に編んだ目の1段下に左針を入れてから、糸をゆっくり引き抜きます。目の向きを確かめて編み直しましょう。"
+  },
+  {
+   "id": "18",
+   "title": "編み図の読み方",
+   "subtitle": "平編み4段と模様の繰り返し",
+   "duration": 9,
+   "steps": [
+    [
+     0,
+     "右下から開始",
+     "1マスが1目、色が糸を示します。表側は最下段を右から左に読みます。"
+    ],
+    [
+     6,
+     "1段上へ",
+     "左端の目を編んで返します。編み図の同じ端で1マス上に移ると矢印は右を向きます。"
+    ]
+   ],
+   "textSteps": [
+    [
+     "裏側",
+     "左から右へ読み、マスの色に合わせて1目ずつ編みます。"
+    ],
+    [
+     "右端で返す",
+     "右端で返して1マス上へ進みます。今度は右から左へ読みます。"
+    ],
+    [
+     "表側",
+     "再び右から左へ読みます。この段の8マスはすべてコーラルです。"
+    ],
+    [
+     "左端で返す",
+     "最後の目を編んで返し、1段上の一番左のマスから続けます。"
+    ],
+    [
+     "4段め",
+     "裏側を左から右へ進み、左右の色の順を比べます。"
+    ],
+    [
+     "繰り返しを探す",
+     "枠内が4目の模様です。8目の中で2回繰り返します。"
+    ]
+   ],
+   "slug": "amizu-yomikata",
+   "headline": "往復編みの編み図の読み方",
+   "description": "配色の編み図を4段分たどります。編み地を返すたびに読む方向を変え、8目の中から4目の繰り返し模様を見つけましょう。"
+  }
+ ]
 }
